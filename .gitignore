@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.wrangler/
+test-results/
+playwright-report/
+.DS_Store
+.dev.vars
+keys/
+work/
+work-missing.txt
+qa/screens/
+qa/compare/
+.cache/
+AKROASI_WEB_PROMPT.txt
+.env
+.env.*
+*.env

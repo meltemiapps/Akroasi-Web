@@ -1,0 +1,868 @@
+{
+ "en": {
+  "shows": [
+   {
+    "id": "signal-garden",
+    "title": "Signal Garden",
+    "author": "Theo Lindqvist & Ama Boateng",
+    "summary": "Two friends on the open web, privacy and the tools we choose.",
+    "category": "Technology",
+    "colors": [
+     "#0B7285",
+     "#0B2A3C"
+    ],
+    "episodes": [
+     "Owning your feed",
+     "Why your phone talks so much",
+     "A small web for small groups",
+     "Passwords, finally explained",
+     "The quiet internet"
+    ],
+    "count": 148,
+    "followed": true
+   },
+   {
+    "id": "open-source-hour",
+    "title": "Open Source Hour",
+    "author": "Ravi Sandoval",
+    "summary": "Conversations with the people who keep free software going.",
+    "category": "Technology",
+    "colors": [
+     "#364FC7",
+     "#1B1F4B"
+    ],
+    "episodes": [
+     "Maintainers on holiday",
+     "The first pull request",
+     "Licences without the lawyers",
+     "Funding the commons"
+    ],
+    "count": 87,
+    "followed": true
+   },
+   {
+    "id": "island-stories",
+    "title": "Island Stories",
+    "author": "Ione Marlow",
+    "summary": "Tales of islands, harbours and the people who lived by the sea.",
+    "category": "History",
+    "colors": [
+     "#E8A15A",
+     "#8A3B12"
+    ],
+    "episodes": [
+     "The lighthouse keeper's ledger",
+     "Sponge divers of the south",
+     "When the ferry stopped",
+     "A harbour in winter"
+    ],
+    "count": 63,
+    "followed": true
+   },
+   {
+    "id": "old-maps",
+    "title": "Old Maps",
+    "author": "Hester Gale",
+    "summary": "Every map tells a story. We read them one at a time.",
+    "category": "History",
+    "colors": [
+     "#B08968",
+     "#4A3221"
+    ],
+    "episodes": [
+     "Coastlines drawn from memory",
+     "The island that never was",
+     "Charts for sailors",
+     "Streets that moved"
+    ],
+    "count": 41,
+    "followed": true
+   },
+   {
+    "id": "quiet-orbit",
+    "title": "Quiet Orbit",
+    "author": "Dr Nell Achebe",
+    "summary": "Space science, slowly and clearly.",
+    "category": "Science",
+    "colors": [
+     "#5F3DC4",
+     "#150B33"
+    ],
+    "episodes": [
+     "Why the Moon drifts away",
+     "Listening to comets",
+     "A year on Mars, in sols",
+     "The colour of starlight"
+    ],
+    "count": 112,
+    "followed": true
+   },
+   {
+    "id": "salt-and-thyme",
+    "title": "Salt & Thyme",
+    "author": "Marisol Vega",
+    "summary": "Home cooking from small kitchens around the Mediterranean.",
+    "category": "Arts",
+    "colors": [
+     "#82A33D",
+     "#2F4A12"
+    ],
+    "episodes": [
+     "Bread without a recipe",
+     "Ten things to do with lemons",
+     "Slow beans",
+     "A picnic for the ferry"
+    ],
+    "count": 76,
+    "followed": true
+   },
+   {
+    "id": "morning-dispatch",
+    "title": "Morning Dispatch",
+    "author": "The Dispatch Desk",
+    "summary": "The day's stories in twenty minutes, every weekday.",
+    "category": "News",
+    "colors": [
+     "#E03131",
+     "#5C0B0B"
+    ],
+    "episodes": [
+     "Monday: what to watch this week",
+     "Friday: the week in review",
+     "Thursday: energy and prices",
+     "Wednesday: elections abroad"
+    ],
+    "count": 530,
+    "followed": true
+   },
+   {
+    "id": "night-ferry",
+    "title": "Night Ferry Tales",
+    "author": "Corin Hale",
+    "summary": "Short stories for the long crossing.",
+    "category": "Fiction",
+    "colors": [
+     "#1C3D6E",
+     "#070F1F"
+    ],
+    "episodes": [
+     "The passenger in cabin nine",
+     "Fog over the strait",
+     "The stowaway's song",
+     "Last boat home"
+    ],
+    "count": 34,
+    "followed": true
+   },
+   {
+    "id": "small-steps",
+    "title": "Small Steps",
+    "author": "Priya Raman",
+    "summary": "Gentle habits for a healthier week.",
+    "category": "Health & Fitness",
+    "colors": [
+     "#20C997",
+     "#0B4A3A"
+    ],
+    "episodes": [
+     "Walking meetings",
+     "Sleep, honestly",
+     "Stretching at your desk",
+     "Cooking for one"
+    ],
+    "count": 58,
+    "followed": true
+   },
+   {
+    "id": "touchline",
+    "title": "The Touchline",
+    "author": "Jonah Pike",
+    "summary": "Grassroots football, from the people on the sidelines.",
+    "category": "Sports",
+    "colors": [
+     "#2B8A3E",
+     "#0B2E14"
+    ],
+    "episodes": [
+     "The volunteer referee",
+     "Muddy boots season",
+     "Cup run dreams",
+     "Training in the dark"
+    ],
+    "count": 95,
+    "followed": true
+   },
+   {
+    "id": "harbour-stories",
+    "title": "Harbour Stories",
+    "author": "Wren Calloway",
+    "summary": "",
+    "category": "History",
+    "colors": [
+     "#1098AD",
+     "#0B3A44"
+    ],
+    "episodes": [],
+    "count": 120,
+    "followed": false
+   },
+   {
+    "id": "stories-from-the-stacks",
+    "title": "Stories from the Stacks",
+    "author": "The Lantern Library",
+    "summary": "",
+    "category": "Books",
+    "colors": [
+     "#C2255C",
+     "#4A0B22"
+    ],
+    "episodes": [],
+    "count": 210,
+    "followed": false
+   },
+   {
+    "id": "small-town-stories",
+    "title": "Small Town Stories",
+    "author": "Ada Finch",
+    "summary": "",
+    "category": "Society & Culture",
+    "colors": [
+     "#F08C00",
+     "#5C3600"
+    ],
+    "episodes": [],
+    "count": 64,
+    "followed": false
+   },
+   {
+    "id": "stories-at-sea",
+    "title": "Stories at Sea",
+    "author": "Captain Lior Ben-Ami",
+    "summary": "",
+    "category": "History",
+    "colors": [
+     "#1971C2",
+     "#0B2647"
+    ],
+    "episodes": [],
+    "count": 39,
+    "followed": false
+   },
+   {
+    "id": "kitchen-table-stories",
+    "title": "Kitchen Table Stories",
+    "author": "Noor & Elsie",
+    "summary": "",
+    "category": "Arts",
+    "colors": [
+     "#E8590C",
+     "#5A2205"
+    ],
+    "episodes": [],
+    "count": 152,
+    "followed": false
+   },
+   {
+    "id": "bedtime-stories",
+    "title": "Bedtime Stories for Grown-ups",
+    "author": "Milo Archer",
+    "summary": "",
+    "category": "Fiction",
+    "colors": [
+     "#4263EB",
+     "#101A4D"
+    ],
+    "episodes": [],
+    "count": 300,
+    "followed": false
+   }
+  ],
+  "chapters": [
+   "Welcome back",
+   "What a feed really is",
+   "Who owns the subscribe button",
+   "Listener mail",
+   "Chapters, transcripts and other gifts",
+   "Paying the people you listen to",
+   "Moving your shows in one file",
+   "Next time"
+  ],
+  "transcript": [
+   [
+    "Ama",
+    "So here's the thing I keep coming back to."
+   ],
+   [
+    "Ama",
+    "A podcast is just a file on the web, and a list that points to it."
+   ],
+   [
+    "Theo",
+    "Which is why anyone can make one, and anyone can listen."
+   ],
+   [
+    "Theo",
+    "No account, no app store for shows, no permission."
+   ],
+   [
+    "Ama",
+    "And the list itself, the feed, belongs to whoever publishes it."
+   ],
+   [
+    "Theo",
+    "Right. If you move to a different host, you take your listeners with you."
+   ],
+   [
+    "Ama",
+    "That still surprises people."
+   ],
+   [
+    "Theo",
+    "It surprised me. I thought the app owned the show."
+   ],
+   [
+    "Ama",
+    "The app is just the player. Like a radio."
+   ],
+   [
+    "Theo",
+    "A radio that remembers where you stopped."
+   ],
+   [
+    "Ama",
+    "And now it can show chapters, and a transcript like this one."
+   ],
+   [
+    "Theo",
+    "Hello, everyone reading along."
+   ],
+   [
+    "Ama",
+    "Transcripts matter more than people think."
+   ],
+   [
+    "Ama",
+    "For anyone who can't hear well, for searching, for quoting us correctly."
+   ],
+   [
+    "Theo",
+    "For quoting us correctly, mostly."
+   ],
+   [
+    "Ama",
+    "We had a lovely letter about that from a listener in Lisbon."
+   ],
+   [
+    "Theo",
+    "She teaches English and uses our episodes in class."
+   ],
+   [
+    "Ama",
+    "With the transcript on the board."
+   ],
+   [
+    "Theo",
+    "That's the best use of this show I've heard of."
+   ],
+   [
+    "Ama",
+    "Then there's the subscribe button."
+   ],
+   [
+    "Theo",
+    "Who owns it, you mean."
+   ],
+   [
+    "Ama",
+    "When a big platform decides what you see first, that's a kind of ownership."
+   ],
+   [
+    "Theo",
+    "An open feed doesn't have a front page. You choose."
+   ],
+   [
+    "Ama",
+    "And you can take your whole list to another app in one file."
+   ],
+   [
+    "Theo",
+    "OPML. The least exciting name for a very good idea."
+   ],
+   [
+    "Ama",
+    "Let's talk about paying creators directly."
+   ],
+   [
+    "Theo",
+    "Value for value. You listen, and if it was worth something, you send something back."
+   ],
+   [
+    "Ama",
+    "From your own wallet, straight to the people who made it."
+   ],
+   [
+    "Theo",
+    "No middleman taking a cut, no paywall."
+   ],
+   [
+    "Ama",
+    "And no obligation. Most people won't, and that's fine."
+   ]
+  ],
+  "hosts": [
+   "Theo Lindqvist",
+   "Ama Boateng"
+  ],
+  "recipients": [
+   [
+    "Theo Lindqvist",
+    45
+   ],
+   [
+    "Ama Boateng",
+    45
+   ],
+   [
+    "Juno Park (editing)",
+    7
+   ],
+   [
+    "Sound design",
+    3
+   ]
+  ]
+ },
+ "el": {
+  "shows": [
+   {
+    "id": "signal-garden",
+    "title": "Ψηφιακός κήπος",
+    "author": "Νίκος Καλλέργης και Δανάη Σταύρου",
+    "summary": "Δύο φίλοι μιλούν για τον ανοιχτό ιστό, την ιδιωτικότητα και τα εργαλεία που επιλέγουμε.",
+    "category": "Technology",
+    "colors": [
+     "#0B7285",
+     "#0B2A3C"
+    ],
+    "episodes": [
+     "Η ροή σας, δική σας",
+     "Γιατί το κινητό μιλάει τόσο πολύ",
+     "Ένας μικρός ιστός για μικρές παρέες",
+     "Οι κωδικοί, επιτέλους απλά",
+     "Το ήσυχο διαδίκτυο"
+    ],
+    "count": 148,
+    "followed": true
+   },
+   {
+    "id": "open-source-hour",
+    "title": "Ώρα ανοιχτού κώδικα",
+    "author": "Γιώργος Ζαφειρίου",
+    "summary": "Συζητήσεις με όσους κρατούν ζωντανό το ελεύθερο λογισμικό.",
+    "category": "Technology",
+    "colors": [
+     "#364FC7",
+     "#1B1F4B"
+    ],
+    "episodes": [
+     "Συντηρητές σε διακοπές",
+     "Η πρώτη συνεισφορά",
+     "Άδειες χωρίς δικηγόρους",
+     "Ποιος πληρώνει τα κοινά"
+    ],
+    "count": 87,
+    "followed": true
+   },
+   {
+    "id": "island-stories",
+    "title": "Ιστορίες του νησιού",
+    "author": "Ελένη Μαυρίδου",
+    "summary": "Ιστορίες για νησιά, λιμάνια και ανθρώπους που έζησαν με τη θάλασσα.",
+    "category": "History",
+    "colors": [
+     "#E8A15A",
+     "#8A3B12"
+    ],
+    "episodes": [
+     "Το τετράδιο του φαροφύλακα",
+     "Οι σφουγγαράδες του νότου",
+     "Όταν σταμάτησε το πλοίο",
+     "Ένα λιμάνι τον χειμώνα"
+    ],
+    "count": 63,
+    "followed": true
+   },
+   {
+    "id": "old-maps",
+    "title": "Παλιοί χάρτες",
+    "author": "Κατερίνα Δούκα",
+    "summary": "Κάθε χάρτης λέει μια ιστορία. Τους διαβάζουμε έναν έναν.",
+    "category": "History",
+    "colors": [
+     "#B08968",
+     "#4A3221"
+    ],
+    "episodes": [
+     "Ακτές σχεδιασμένες από μνήμης",
+     "Το νησί που δεν υπήρξε",
+     "Χάρτες για ναυτικούς",
+     "Δρόμοι που μετακόμισαν"
+    ],
+    "count": 41,
+    "followed": true
+   },
+   {
+    "id": "quiet-orbit",
+    "title": "Ήσυχη τροχιά",
+    "author": "Δρ Άρης Λεβέντης",
+    "summary": "Επιστήμη του διαστήματος, αργά και καθαρά.",
+    "category": "Science",
+    "colors": [
+     "#5F3DC4",
+     "#150B33"
+    ],
+    "episodes": [
+     "Γιατί απομακρύνεται η Σελήνη",
+     "Ακούγοντας τους κομήτες",
+     "Ένας χρόνος στον Άρη",
+     "Το χρώμα του αστρικού φωτός"
+    ],
+    "count": 112,
+    "followed": true
+   },
+   {
+    "id": "salt-and-thyme",
+    "title": "Αλάτι και θυμάρι",
+    "author": "Μαρίνα Αλεξίου",
+    "summary": "Σπιτική μαγειρική από μικρές κουζίνες της Μεσογείου.",
+    "category": "Arts",
+    "colors": [
+     "#82A33D",
+     "#2F4A12"
+    ],
+    "episodes": [
+     "Ψωμί χωρίς συνταγή",
+     "Δέκα ιδέες με λεμόνια",
+     "Φασόλια σε χαμηλή φωτιά",
+     "Κολατσιό για το πλοίο"
+    ],
+    "count": 76,
+    "followed": true
+   },
+   {
+    "id": "morning-dispatch",
+    "title": "Πρωινή ανταπόκριση",
+    "author": "Η σύνταξη της Ανταπόκρισης",
+    "summary": "Οι ειδήσεις της ημέρας σε είκοσι λεπτά, κάθε καθημερινή.",
+    "category": "News",
+    "colors": [
+     "#E03131",
+     "#5C0B0B"
+    ],
+    "episodes": [
+     "Δευτέρα: τι έρχεται αυτή την εβδομάδα",
+     "Παρασκευή: η εβδομάδα που πέρασε",
+     "Πέμπτη: ενέργεια και τιμές",
+     "Τετάρτη: εκλογές στο εξωτερικό"
+    ],
+    "count": 530,
+    "followed": true
+   },
+   {
+    "id": "night-ferry",
+    "title": "Το νυχτερινό πλοίο",
+    "author": "Στέλιος Ραφτόπουλος",
+    "summary": "Μικρές ιστορίες για το μεγάλο ταξίδι.",
+    "category": "Fiction",
+    "colors": [
+     "#1C3D6E",
+     "#070F1F"
+    ],
+    "episodes": [
+     "Ο επιβάτης της καμπίνας εννέα",
+     "Ομίχλη στο στενό",
+     "Το τραγούδι του λαθρεπιβάτη",
+     "Το τελευταίο πλοίο"
+    ],
+    "count": 34,
+    "followed": true
+   },
+   {
+    "id": "small-steps",
+    "title": "Μικρά βήματα",
+    "author": "Ιωάννα Πετρίδου",
+    "summary": "Ήπιες συνήθειες για μια πιο υγιή εβδομάδα.",
+    "category": "Health & Fitness",
+    "colors": [
+     "#20C997",
+     "#0B4A3A"
+    ],
+    "episodes": [
+     "Συναντήσεις με περπάτημα",
+     "Ο ύπνος, με ειλικρίνεια",
+     "Διατάσεις στο γραφείο",
+     "Μαγειρική για έναν"
+    ],
+    "count": 58,
+    "followed": true
+   },
+   {
+    "id": "touchline",
+    "title": "Στην κερκίδα",
+    "author": "Μάνος Κυριακίδης",
+    "summary": "Ερασιτεχνικό ποδόσφαιρο, από όσους στέκονται στο πλάι.",
+    "category": "Sports",
+    "colors": [
+     "#2B8A3E",
+     "#0B2E14"
+    ],
+    "episodes": [
+     "Ο εθελοντής διαιτητής",
+     "Η εποχή της λάσπης",
+     "Όνειρα κυπέλλου",
+     "Προπόνηση στο σκοτάδι"
+    ],
+    "count": 95,
+    "followed": true
+   },
+   {
+    "id": "harbour-stories",
+    "title": "Ιστορίες του λιμανιού",
+    "author": "Θοδωρής Βλάχος",
+    "summary": "",
+    "category": "History",
+    "colors": [
+     "#1098AD",
+     "#0B3A44"
+    ],
+    "episodes": [],
+    "count": 120,
+    "followed": false
+   },
+   {
+    "id": "stories-from-the-stacks",
+    "title": "Ιστορίες από τη βιβλιοθήκη",
+    "author": "Δημοτική Βιβλιοθήκη Λύχνος",
+    "summary": "",
+    "category": "Books",
+    "colors": [
+     "#C2255C",
+     "#4A0B22"
+    ],
+    "episodes": [],
+    "count": 210,
+    "followed": false
+   },
+   {
+    "id": "small-town-stories",
+    "title": "Ιστορίες της γειτονιάς",
+    "author": "Άννα Φραγκιαδάκη",
+    "summary": "",
+    "category": "Society & Culture",
+    "colors": [
+     "#F08C00",
+     "#5C3600"
+    ],
+    "episodes": [],
+    "count": 64,
+    "followed": false
+   },
+   {
+    "id": "stories-at-sea",
+    "title": "Ιστορίες της θάλασσας",
+    "author": "Καπετάν Λευτέρης",
+    "summary": "",
+    "category": "History",
+    "colors": [
+     "#1971C2",
+     "#0B2647"
+    ],
+    "episodes": [],
+    "count": 39,
+    "followed": false
+   },
+   {
+    "id": "kitchen-table-stories",
+    "title": "Ιστορίες της κουζίνας",
+    "author": "Νεφέλη και Ρένα",
+    "summary": "",
+    "category": "Arts",
+    "colors": [
+     "#E8590C",
+     "#5A2205"
+    ],
+    "episodes": [],
+    "count": 152,
+    "followed": false
+   },
+   {
+    "id": "bedtime-stories",
+    "title": "Ιστορίες για μεγάλους πριν τον ύπνο",
+    "author": "Μίλτος Αρχοντής",
+    "summary": "",
+    "category": "Fiction",
+    "colors": [
+     "#4263EB",
+     "#101A4D"
+    ],
+    "episodes": [],
+    "count": 300,
+    "followed": false
+   }
+  ],
+  "chapters": [
+   "Καλώς ήρθατε",
+   "Τι είναι στ' αλήθεια μια ροή",
+   "Ποιος ελέγχει το κουμπί της συνδρομής",
+   "Τα γράμματά σας",
+   "Κεφάλαια, απομαγνητοφωνήσεις και άλλα δώρα",
+   "Πληρώνοντας όσους ακούτε",
+   "Όλα σας τα podcast σε ένα αρχείο",
+   "Την επόμενη φορά"
+  ],
+  "transcript": [
+   [
+    "Δανάη",
+    "Λοιπόν, υπάρχει κάτι που μου έρχεται συνέχεια στο μυαλό."
+   ],
+   [
+    "Δανάη",
+    "Ένα podcast είναι απλώς ένα αρχείο στον ιστό και μια λίστα που δείχνει σε αυτό."
+   ],
+   [
+    "Νίκος",
+    "Γι' αυτό μπορεί ο καθένας να φτιάξει ένα, και ο καθένας να το ακούσει."
+   ],
+   [
+    "Νίκος",
+    "Χωρίς λογαριασμό, χωρίς άδεια από κανέναν."
+   ],
+   [
+    "Δανάη",
+    "Και η λίστα, η ροή, ανήκει σε όποιον τη δημοσιεύει."
+   ],
+   [
+    "Νίκος",
+    "Ακριβώς. Αν αλλάξεις πάροχο, παίρνεις μαζί και τους ακροατές σου."
+   ],
+   [
+    "Δανάη",
+    "Αυτό ακόμα εκπλήσσει τον κόσμο."
+   ],
+   [
+    "Νίκος",
+    "Εμένα με εξέπληξε. Νόμιζα ότι η εφαρμογή είχε την εκπομπή."
+   ],
+   [
+    "Δανάη",
+    "Η εφαρμογή είναι μόνο η συσκευή αναπαραγωγής. Σαν ένα ραδιόφωνο."
+   ],
+   [
+    "Νίκος",
+    "Ένα ραδιόφωνο που θυμάται πού σταμάτησες."
+   ],
+   [
+    "Δανάη",
+    "Και τώρα δείχνει κεφάλαια, και κείμενο σαν αυτό εδώ."
+   ],
+   [
+    "Νίκος",
+    "Γεια σε όσους διαβάζουν μαζί μας."
+   ],
+   [
+    "Δανάη",
+    "Οι απομαγνητοφωνήσεις έχουν μεγαλύτερη σημασία απ' όσο νομίζουμε."
+   ],
+   [
+    "Δανάη",
+    "Για όσους δεν ακούν καλά, για την αναζήτηση, για να μας παραθέτουν σωστά."
+   ],
+   [
+    "Νίκος",
+    "Κυρίως για να μας παραθέτουν σωστά."
+   ],
+   [
+    "Δανάη",
+    "Πήραμε ένα όμορφο γράμμα γι' αυτό από μια ακροάτρια στη Θεσσαλονίκη."
+   ],
+   [
+    "Νίκος",
+    "Διδάσκει αγγλικά και χρησιμοποιεί τα επεισόδιά μας στην τάξη."
+   ],
+   [
+    "Δανάη",
+    "Με το κείμενο στον πίνακα."
+   ],
+   [
+    "Νίκος",
+    "Καλύτερη χρήση της εκπομπής μας δεν έχω ακούσει."
+   ],
+   [
+    "Δανάη",
+    "Μετά είναι το κουμπί της συνδρομής."
+   ],
+   [
+    "Νίκος",
+    "Ποιος το ελέγχει, εννοείς."
+   ],
+   [
+    "Δανάη",
+    "Όταν μια μεγάλη πλατφόρμα αποφασίζει τι βλέπεις πρώτο, αυτό είναι ένα είδος ιδιοκτησίας."
+   ],
+   [
+    "Νίκος",
+    "Μια ανοιχτή ροή δεν έχει πρωτοσέλιδο. Διαλέγεις εσύ."
+   ],
+   [
+    "Δανάη",
+    "Και μπορείς να πάρεις όλη τη λίστα σου σε άλλη εφαρμογή, με ένα αρχείο."
+   ],
+   [
+    "Νίκος",
+    "OPML. Το πιο βαρετό όνομα για μια πολύ καλή ιδέα."
+   ],
+   [
+    "Δανάη",
+    "Ας μιλήσουμε για την απευθείας στήριξη των δημιουργών."
+   ],
+   [
+    "Νίκος",
+    "Value for value. Ακούς, και αν άξιζε κάτι, στέλνεις κάτι πίσω."
+   ],
+   [
+    "Δανάη",
+    "Από το δικό σου πορτοφόλι, κατευθείαν σε όσους το έφτιαξαν."
+   ],
+   [
+    "Νίκος",
+    "Χωρίς μεσάζοντα που κρατά ποσοστό, χωρίς συνδρομή."
+   ],
+   [
+    "Δανάη",
+    "Και χωρίς καμία υποχρέωση. Οι περισσότεροι δεν θα στείλουν, και είναι εντάξει."
+   ]
+  ],
+  "hosts": [
+   "Νίκος Καλλέργης",
+   "Δανάη Σταύρου"
+  ],
+  "recipients": [
+   [
+    "Νίκος Καλλέργης",
+    45
+   ],
+   [
+    "Δανάη Σταύρου",
+    45
+   ],
+   [
+    "Ηλέκτρα Νικολάου (μοντάζ)",
+    7
+   ],
+   [
+    "Ηχητικός σχεδιασμός",
+    3
+   ]
+  ]
+ }
+}

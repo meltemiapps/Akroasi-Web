@@ -1,0 +1,530 @@
+{
+ "A free, open-source podcast player with no account, no ads and no tracking. Listen right here, or get the apps.": {
+  "en": "A free, open-source podcast player with no account, no ads and no tracking. Listen right here, or get the apps.",
+  "el": "Δωρεάν πρόγραμμα αναπαραγωγής podcast ανοιχτού κώδικα, χωρίς λογαριασμό, διαφημίσεις και παρακολούθηση. Ακούστε εδώ ή κατεβάστε τις εφαρμογές.",
+  "es-MX": "Un reproductor de podcasts gratuito y de código abierto, sin cuenta, sin anuncios y sin rastreo. Escucha aquí mismo o descarga las apps.",
+  "es": "Un reproductor de podcasts gratuito y de código abierto, sin cuenta, sin anuncios y sin rastreo. Escucha aquí mismo o consigue las apps.",
+  "it": "Un player di podcast gratuito e open source, senza account, senza pubblicità e senza tracciamento. Ascolta direttamente qui, oppure scarica le app.",
+  "fr": "Un lecteur de podcasts gratuit et open source, sans compte, sans publicité et sans pistage. Écoutez ici même, ou obtenez les apps."
+ },
+ "About Akroasi": {
+  "en": "About Akroasi",
+  "el": "Σχετικά με το Akroasi",
+  "es-MX": "Acerca de Akroasi",
+  "es": "Acerca de Akroasi",
+  "it": "Informazioni su Akroasi",
+  "fr": "À propos d’Akroasi"
+ },
+ "Added to Up Next": {
+  "en": "Added to Up Next",
+  "el": "Προστέθηκε στα «Επόμενα»",
+  "es-MX": "Agregado a «A continuación»",
+  "es": "Añadido a A continuación",
+  "it": "Aggiunto a In coda",
+  "fr": "Ajouté à À suivre"
+ },
+ "Always straight from the publisher or their host, when you play an episode. Never through our server.": {
+  "en": "Always straight from the publisher or their host, when you play an episode. Never through our server.",
+  "el": "Πάντα απευθείας από τον εκδότη ή τον πάροχο φιλοξενίας του, όταν παίζετε ένα επεισόδιο. Ποτέ μέσω του διακομιστή μας.",
+  "es-MX": "Siempre directamente del editor o de su proveedor de alojamiento, cuando reproduces un episodio. Nunca a través de nuestro servidor.",
+  "es": "Siempre directamente del editor o de su alojamiento, cuando reproduces un episodio. Nunca a través de nuestro servidor.",
+  "it": "Sempre direttamente dall'editore o dal suo hosting, quando ascolti un episodio. Mai tramite il nostro server.",
+  "fr": "Toujours directement depuis l’éditeur ou son hébergeur, quand vous écoutez un épisode. Jamais via notre serveur."
+ },
+ "An OPML file from Akroasi on iPhone, iPad or Mac, or a backup from this site, works too.": {
+  "en": "An OPML file from Akroasi on iPhone, iPad or Mac, or a backup from this site, works too.",
+  "el": "Λειτουργεί επίσης ένα αρχείο OPML από το Akroasi σε iPhone, iPad ή Mac, ή ένα αντίγραφο ασφαλείας από αυτόν τον ιστότοπο.",
+  "es-MX": "También funciona un archivo OPML de Akroasi en iPhone, iPad o Mac, o una copia de seguridad de este sitio.",
+  "es": "También sirve un archivo OPML de Akroasi en iPhone, iPad o Mac, o una copia de seguridad de este sitio.",
+  "it": "Funziona anche un file OPML di Akroasi su iPhone, iPad o Mac, o un backup di questo sito.",
+  "fr": "Un fichier OPML d’Akroasi sur iPhone, iPad ou Mac, ou une sauvegarde de ce site, fonctionne aussi."
+ },
+ "Apps": {
+  "en": "Apps",
+  "el": "Εφαρμογές",
+  "es-MX": "Apps",
+  "es": "Apps",
+  "it": "App",
+  "fr": "Apps"
+ },
+ "Backup": {
+  "en": "Backup",
+  "el": "Αντίγραφο ασφαλείας",
+  "es-MX": "Copia de seguridad",
+  "es": "Copia de seguridad",
+  "it": "Backup",
+  "fr": "Sauvegarde"
+ },
+ "Clip saved. Find it in Library › Clips.": {
+  "en": "Clip saved. Find it in Library › Clips.",
+  "el": "Το απόσπασμα αποθηκεύτηκε. Θα το βρείτε στη Βιβλιοθήκη › Αποσπάσματα.",
+  "es-MX": "Se guardó el clip. Encuéntralo en Biblioteca › Clips.",
+  "es": "Clip guardado. Lo encontrarás en Biblioteca › Clips.",
+  "it": "Clip salvata. La trovi in Libreria › Clip.",
+  "fr": "Extrait enregistré. Retrouvez-le dans Bibliothèque › Extraits."
+ },
+ "Connecting…": {
+  "en": "Connecting…",
+  "el": "Σύνδεση…",
+  "es-MX": "Conectando…",
+  "es": "Conectando…",
+  "it": "Connessione…",
+  "fr": "Connexion…"
+ },
+ "Copied": {
+  "en": "Copied",
+  "el": "Αντιγράφηκε",
+  "es-MX": "Copiado",
+  "es": "Copiado",
+  "it": "Copiato",
+  "fr": "Copié"
+ },
+ "Copy": {
+  "en": "Copy",
+  "el": "Αντιγραφή",
+  "es-MX": "Copiar",
+  "es": "Copiar",
+  "it": "Copia",
+  "fr": "Copier"
+ },
+ "Couldn't play this episode. Check your connection and try again.": {
+  "en": "Couldn't play this episode. Check your connection and try again.",
+  "el": "Δεν ήταν δυνατή η αναπαραγωγή του επεισοδίου. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.",
+  "es-MX": "No se pudo reproducir este episodio. Verifica tu conexión y vuelve a intentarlo.",
+  "es": "No se ha podido reproducir este episodio. Comprueba tu conexión y vuelve a intentarlo.",
+  "it": "Impossibile riprodurre questo episodio. Controlla la connessione e riprova.",
+  "fr": "Impossible de lire cet épisode. Vérifiez votre connexion et réessayez."
+ },
+ "Credits": {
+  "en": "Credits",
+  "el": "Συντελεστές",
+  "es-MX": "Créditos",
+  "es": "Créditos",
+  "it": "Riconoscimenti",
+  "fr": "Crédits"
+ },
+ "Delete station": {
+  "en": "Delete station",
+  "el": "Διαγραφή σταθμού",
+  "es-MX": "Eliminar estación",
+  "es": "Eliminar emisora",
+  "it": "Elimina stazione",
+  "fr": "Supprimer la station"
+ },
+ "Edit station": {
+  "en": "Edit station",
+  "el": "Επεξεργασία σταθμού",
+  "es-MX": "Editar estación",
+  "es": "Editar emisora",
+  "it": "Modifica stazione",
+  "fr": "Modifier la station"
+ },
+ "Everything this browser keeps: shows, positions, Up Next, clips, stations, boosts and settings, in one file. Passwords are left out.": {
+  "en": "Everything this browser keeps: shows, positions, Up Next, clips, stations, boosts and settings, in one file. Passwords are left out.",
+  "el": "Όλα όσα κρατά αυτό το πρόγραμμα περιήγησης: podcast, θέσεις αναπαραγωγής, «Επόμενα», αποσπάσματα, σταθμοί, Boost και ρυθμίσεις, σε ένα αρχείο. Οι κωδικοί δεν περιλαμβάνονται.",
+  "es-MX": "Todo lo que guarda este navegador: programas, posiciones, A continuación, clips, estaciones, Boosts y configuración, en un solo archivo. Las contraseñas no se incluyen.",
+  "es": "Todo lo que guarda este navegador: programas, posiciones, A continuación, clips, emisoras, Boosts y ajustes, en un solo archivo. Las contraseñas no se incluyen.",
+  "it": "Tutto ciò che questo browser conserva: programmi, posizioni, In coda, clip, stazioni, Boost e impostazioni, in un unico file. Le password non sono incluse.",
+  "fr": "Tout ce que ce navigateur conserve : émissions, positions, À suivre, extraits, stations, Boosts et réglages, dans un seul fichier. Les mots de passe n’y figurent pas."
+ },
+ "Export backup": {
+  "en": "Export backup",
+  "el": "Εξαγωγή αντιγράφου ασφαλείας",
+  "es-MX": "Exportar copia de seguridad",
+  "es": "Exportar copia de seguridad",
+  "it": "Esporta backup",
+  "fr": "Exporter une sauvegarde"
+ },
+ "Follow a few shows first.": {
+  "en": "Follow a few shows first.",
+  "el": "Ακολουθήστε πρώτα μερικά podcast.",
+  "es-MX": "Primero sigue algunos programas.",
+  "es": "Sigue primero algunos programas.",
+  "it": "Prima segui qualche programma.",
+  "fr": "Suivez d’abord quelques émissions."
+ },
+ "From the publisher or the directory you searched. Your browser may keep a copy in its cache.": {
+  "en": "From the publisher or the directory you searched. Your browser may keep a copy in its cache.",
+  "el": "Από τον εκδότη ή τον κατάλογο στον οποίο κάνατε αναζήτηση. Το πρόγραμμα περιήγησής σας μπορεί να κρατήσει ένα αντίγραφο στην προσωρινή του μνήμη.",
+  "es-MX": "Del editor o del directorio en el que buscaste. Tu navegador puede guardar una copia en su caché.",
+  "es": "Del editor o del directorio en el que has buscado. Tu navegador puede guardar una copia en caché.",
+  "it": "Dall'editore o dalla directory in cui hai cercato. Il browser può conservarne una copia in cache.",
+  "fr": "Depuis l’éditeur ou l’annuaire dans lequel vous avez cherché. Votre navigateur peut en garder une copie dans son cache."
+ },
+ "Get the apps": {
+  "en": "Get the apps",
+  "el": "Κατεβάστε τις εφαρμογές",
+  "es-MX": "Descarga las apps",
+  "es": "Consigue las apps",
+  "it": "Scarica le app",
+  "fr": "Obtenir les apps"
+ },
+ "High contrast": {
+  "en": "High contrast",
+  "el": "Υψηλή αντίθεση",
+  "es-MX": "Alto contraste",
+  "es": "Alto contraste",
+  "it": "Contrasto elevato",
+  "fr": "Contraste élevé"
+ },
+ "Import backup": {
+  "en": "Import backup",
+  "el": "Εισαγωγή αντιγράφου ασφαλείας",
+  "es-MX": "Importar copia de seguridad",
+  "es": "Importar copia de seguridad",
+  "it": "Importa backup",
+  "fr": "Importer une sauvegarde"
+ },
+ "In Progress": {
+  "en": "In Progress",
+  "el": "Σε εξέλιξη",
+  "es-MX": "En curso",
+  "es": "En curso",
+  "it": "In corso",
+  "fr": "En cours"
+ },
+ "Its episodes, positions and clips are removed from this browser.": {
+  "en": "Its episodes, positions and clips are removed from this browser.",
+  "el": "Τα επεισόδια, οι θέσεις αναπαραγωγής και τα αποσπάσματά του αφαιρούνται από αυτό το πρόγραμμα περιήγησης.",
+  "es-MX": "Sus episodios, posiciones y clips se eliminan de este navegador.",
+  "es": "Sus episodios, posiciones y clips se eliminan de este navegador.",
+  "it": "I suoi episodi, le posizioni e le clip vengono rimossi da questo browser.",
+  "fr": "Ses épisodes, positions et extraits sont supprimés de ce navigateur."
+ },
+ "Keyboard and media keys": {
+  "en": "Keyboard and media keys",
+  "el": "Πληκτρολόγιο και πλήκτρα πολυμέσων",
+  "es-MX": "Teclado y teclas multimedia",
+  "es": "Teclado y teclas multimedia",
+  "it": "Tastiera e tasti multimediali",
+  "fr": "Clavier et touches multimédias"
+ },
+ "Link copied": {
+  "en": "Link copied",
+  "el": "Ο σύνδεσμος αντιγράφηκε",
+  "es-MX": "Enlace copiado",
+  "es": "Enlace copiado",
+  "it": "Link copiato",
+  "fr": "Lien copié"
+ },
+ "Loading…": {
+  "en": "Loading…",
+  "el": "Φόρτωση…",
+  "es-MX": "Cargando…",
+  "es": "Cargando…",
+  "it": "Caricamento…",
+  "fr": "Chargement…"
+ },
+ "Location": {
+  "en": "Location",
+  "el": "Τοποθεσία",
+  "es-MX": "Ubicación",
+  "es": "Ubicación",
+  "it": "Luogo",
+  "fr": "Lieu"
+ },
+ "Move down": {
+  "en": "Move down",
+  "el": "Μετακίνηση κάτω",
+  "es-MX": "Bajar",
+  "es": "Bajar",
+  "it": "Sposta giù",
+  "fr": "Descendre"
+ },
+ "Move up": {
+  "en": "Move up",
+  "el": "Μετακίνηση πάνω",
+  "es-MX": "Subir",
+  "es": "Subir",
+  "it": "Sposta su",
+  "fr": "Monter"
+ },
+ "New": {
+  "en": "New",
+  "el": "Νέα",
+  "es-MX": "Nuevo",
+  "es": "Nuevos",
+  "it": "Nuovi",
+  "fr": "Nouveau"
+ },
+ "No analytics, no tracking and no data collection of any kind: no accounts, no cookies, no crash reporters, no ad networks and no logs about visitors. Your shows, positions, Up Next, clips, stations and boosts stay in this browser unless you turn on sync.": {
+  "en": "No analytics, no tracking and no data collection of any kind: no accounts, no cookies, no crash reporters, no ad networks and no logs about visitors. Your shows, positions, Up Next, clips, stations and boosts stay in this browser unless you turn on sync.",
+  "el": "Καμία ανάλυση χρήσης, καμία παρακολούθηση και καμία συλλογή δεδομένων οποιουδήποτε είδους: χωρίς λογαριασμούς, cookies, αναφορές σφαλμάτων, διαφημιστικά δίκτυα και αρχεία καταγραφής για τους επισκέπτες. Τα podcast, οι θέσεις αναπαραγωγής, τα «Επόμενα», τα αποσπάσματα, οι σταθμοί και τα Boost σας μένουν σε αυτό το πρόγραμμα περιήγησης, εκτός αν ενεργοποιήσετε τον συγχρονισμό.",
+  "es-MX": "Sin analíticas, sin rastreo y sin recopilación de datos de ningún tipo: sin cuentas, sin cookies, sin informes de fallas, sin redes publicitarias y sin registros sobre los visitantes. Tus programas, posiciones, A continuación, clips, estaciones y Boosts se quedan en este navegador a menos que actives la sincronización.",
+  "es": "Sin analíticas, sin rastreo y sin recopilación de datos de ningún tipo: sin cuentas, sin cookies, sin informes de fallos, sin redes publicitarias y sin registros sobre los visitantes. Tus programas, posiciones, A continuación, clips, emisoras y Boosts se quedan en este navegador salvo que actives la sincronización.",
+  "it": "Nessuna analisi, nessun tracciamento e nessuna raccolta di dati di alcun tipo: niente account, niente cookie, niente report sugli arresti anomali, niente reti pubblicitarie e nessun log sui visitatori. I tuoi programmi, le posizioni, In coda, le clip, le stazioni e i Boost restano in questo browser, a meno che tu non attivi la sincronizzazione.",
+  "fr": "Aucune mesure d’audience, aucun pistage et aucune collecte de données d’aucune sorte : pas de compte, pas de cookies, pas de rapport de plantage, pas de régie publicitaire et aucun journal sur les visiteurs. Vos émissions, positions, À suivre, extraits, stations et Boosts restent dans ce navigateur, sauf si vous activez la synchronisation."
+ },
+ "Only to the gPodder-compatible server you enter; through this site's server only if yours doesn't allow web pages. Your password is never kept there.": {
+  "en": "Only to the gPodder-compatible server you enter; through this site's server only if yours doesn't allow web pages. Your password is never kept there.",
+  "el": "Μόνο στον διακομιστή συμβατό με gPodder που εισάγετε· μέσω του διακομιστή αυτού του ιστότοπου μόνο αν ο δικός σας δεν το επιτρέπει στις ιστοσελίδες. Ο κωδικός σας δεν φυλάσσεται ποτέ εκεί.",
+  "es-MX": "Solo al servidor compatible con gPodder que indiques; a través del servidor de este sitio solo si el tuyo no lo permite a las páginas web. Tu contraseña nunca se guarda ahí.",
+  "es": "Solo al servidor compatible con gPodder que indiques; a través del servidor de este sitio solo si el tuyo no lo permite a las páginas web. Tu contraseña nunca se guarda allí.",
+  "it": "Solo al server compatibile con gPodder che indichi; tramite il server di questo sito solo se il tuo non lo consente alle pagine web. La tua password non viene mai conservata lì.",
+  "fr": "Uniquement vers le serveur compatible gPodder que vous indiquez ; via le serveur de ce site seulement si le vôtre ne l’autorise pas aux pages web. Votre mot de passe n’y est jamais conservé."
+ },
+ "Open in a new tab": {
+  "en": "Open in a new tab",
+  "el": "Άνοιγμα σε νέα καρτέλα",
+  "es-MX": "Abrir en una pestaña nueva",
+  "es": "Abrir en una pestaña nueva",
+  "it": "Apri in una nuova scheda",
+  "fr": "Ouvrir dans un nouvel onglet"
+ },
+ "Optional. Search already works without this. A free key of your own from podcastindex.org, or a proxy you run, replaces the site's built-in access. It is kept only in this browser and sent only to the Podcast Index.": {
+  "en": "Optional. Search already works without this. A free key of your own from podcastindex.org, or a proxy you run, replaces the site's built-in access. It is kept only in this browser and sent only to the Podcast Index.",
+  "el": "Προαιρετικό. Η αναζήτηση λειτουργεί ήδη και χωρίς αυτό. Ένα δωρεάν δικό σας κλειδί από το podcastindex.org, ή ένας διακομιστής μεσολάβησης που διαχειρίζεστε, αντικαθιστά την ενσωματωμένη πρόσβαση του ιστότοπου. Φυλάσσεται μόνο σε αυτό το πρόγραμμα περιήγησης και αποστέλλεται μόνο στο Podcast Index.",
+  "es-MX": "Opcional. La búsqueda ya funciona sin esto. Una clave gratuita propia de podcastindex.org, o un proxy que administres, reemplaza el acceso integrado del sitio. Se guarda solo en este navegador y se envía solo a Podcast Index.",
+  "es": "Opcional. La búsqueda ya funciona sin esto. Una clave gratuita propia de podcastindex.org, o un proxy que gestiones tú, sustituye el acceso integrado del sitio. Solo se guarda en este navegador y solo se envía al Podcast Index.",
+  "it": "Facoltativo. La ricerca funziona già senza. Una chiave gratuita tua da podcastindex.org, o un proxy che gestisci tu, sostituisce l'accesso integrato del sito. Viene conservata solo in questo browser e inviata solo al Podcast Index.",
+  "fr": "Facultatif. La recherche fonctionne déjà sans cela. Une clé gratuite à votre nom obtenue sur podcastindex.org, ou un proxy que vous gérez, remplace l’accès intégré du site. Elle n’est conservée que dans ce navigateur et n’est envoyée qu’au Podcast Index."
+ },
+ "Plain JavaScript with no framework, analytics or third-party scripts. One small library draws the Boost codes (qrcode-generator, MIT); icons are Lucide (ISC).": {
+  "en": "Plain JavaScript with no framework, analytics or third-party scripts. One small library draws the Boost codes (qrcode-generator, MIT); icons are Lucide (ISC).",
+  "el": "Απλή JavaScript χωρίς framework, ανάλυση χρήσης ή σενάρια τρίτων. Μια μικρή βιβλιοθήκη σχεδιάζει τους κωδικούς Boost (qrcode-generator, MIT)· τα εικονίδια είναι Lucide (ISC).",
+  "es-MX": "JavaScript simple, sin framework, analíticas ni scripts de terceros. Una pequeña biblioteca dibuja los códigos de Boost (qrcode-generator, MIT); los iconos son de Lucide (ISC).",
+  "es": "JavaScript sin más, sin framework, analíticas ni scripts de terceros. Una pequeña biblioteca dibuja los códigos de los Boosts (qrcode-generator, MIT); los iconos son de Lucide (ISC).",
+  "it": "JavaScript semplice senza framework, analisi o script di terze parti. Una piccola libreria disegna i codici dei Boost (qrcode-generator, MIT); le icone sono Lucide (ISC).",
+  "fr": "Du JavaScript simple, sans framework, mesure d’audience ni script tiers. Une petite bibliothèque dessine les codes des Boosts (qrcode-generator, MIT) ; les icônes sont de Lucide (ISC)."
+ },
+ "Player": {
+  "en": "Player",
+  "el": "Αναπαραγωγή",
+  "es-MX": "Reproductor",
+  "es": "Reproductor",
+  "it": "Player",
+  "fr": "Lecteur"
+ },
+ "Podcast Player": {
+  "en": "Podcast Player",
+  "el": "Πρόγραμμα αναπαραγωγής podcast",
+  "es-MX": "Reproductor de podcasts",
+  "es": "Reproductor de podcasts",
+  "it": "Player di podcast",
+  "fr": "Lecteur de podcasts"
+ },
+ "Popular in Greece": {
+  "en": "Popular in Greece",
+  "el": "Δημοφιλή στην Ελλάδα",
+  "es-MX": "Populares en Grecia",
+  "es": "Populares en Grecia",
+  "it": "Popolari in Grecia",
+  "fr": "Populaires en Grèce"
+ },
+ "Preview: nothing is saved until you follow.": {
+  "en": "Preview: nothing is saved until you follow.",
+  "el": "Προεπισκόπηση: τίποτα δεν αποθηκεύεται μέχρι να το ακολουθήσετε.",
+  "es-MX": "Vista previa: no se guarda nada hasta que lo sigas.",
+  "es": "Vista previa: no se guarda nada hasta que lo sigas.",
+  "it": "Anteprima: non viene salvato nulla finché non segui il programma.",
+  "fr": "Aperçu : rien n’est enregistré tant que vous ne suivez pas l’émission."
+ },
+ "Remove from Up Next": {
+  "en": "Remove from Up Next",
+  "el": "Αφαίρεση από τα «Επόμενα»",
+  "es-MX": "Quitar de «A continuación»",
+  "es": "Quitar de A continuación",
+  "it": "Rimuovi da In coda",
+  "fr": "Retirer de À suivre"
+ },
+ "Requests carry no cookies, no advertising or device identifier and no account. Your browser writes the User-Agent itself and doesn't let web pages change it. Requests made by this site's server say only “Akroasi/1.0”.": {
+  "en": "Requests carry no cookies, no advertising or device identifier and no account. Your browser writes the User-Agent itself and doesn't let web pages change it. Requests made by this site's server say only “Akroasi/1.0”.",
+  "el": "Τα αιτήματα δεν περιέχουν cookies, αναγνωριστικό διαφήμισης ή συσκευής, ούτε λογαριασμό. Το User-Agent το συμπληρώνει το ίδιο το πρόγραμμα περιήγησής σας και δεν επιτρέπει στις ιστοσελίδες να το αλλάξουν. Τα αιτήματα από τον διακομιστή αυτού του ιστότοπου αναφέρουν μόνο «Akroasi/1.0».",
+  "es-MX": "Las solicitudes no llevan cookies, identificador publicitario ni del dispositivo, ni cuenta. Tu navegador escribe el User-Agent por sí mismo y no deja que las páginas web lo cambien. Las solicitudes que hace el servidor de este sitio solo dicen “Akroasi/1.0”.",
+  "es": "Las solicitudes no llevan cookies, identificador publicitario ni de dispositivo, ni cuenta. Tu navegador escribe el User-Agent por sí mismo y no deja que las páginas web lo cambien. Las solicitudes que hace el servidor de este sitio solo indican «Akroasi/1.0».",
+  "it": "Le richieste non contengono cookie, identificatori pubblicitari o del dispositivo, né account. Il browser scrive da sé lo User-Agent e non consente alle pagine web di modificarlo. Le richieste effettuate dal server di questo sito indicano solo “Akroasi/1.0”.",
+  "fr": "Les requêtes ne contiennent ni cookies, ni identifiant publicitaire ou d’appareil, ni compte. Votre navigateur rédige lui-même le User-Agent et ne laisse pas les pages web le modifier. Les requêtes effectuées par le serveur de ce site indiquent seulement « Akroasi/1.0 »."
+ },
+ "Same as the browser": {
+  "en": "Same as the browser",
+  "el": "Όπως στο πρόγραμμα περιήγησης",
+  "es-MX": "Igual que el navegador",
+  "es": "Igual que el navegador",
+  "it": "Come il browser",
+  "fr": "Comme le navigateur"
+ },
+ "Scan this to copy the node key for %1$@. In your wallet, choose keysend and send %2$lld sats.": {
+  "en": "Scan this to copy the node key for %1$@. In your wallet, choose keysend and send %2$lld sats.",
+  "el": "Σαρώστε τον κωδικό για να αντιγράψετε το κλειδί κόμβου για %1$@. Στο πορτοφόλι σας, επιλέξτε keysend και στείλτε %2$lld sats.",
+  "es-MX": "Escanea esto para copiar la clave del nodo de %1$@. En tu billetera, elige keysend y envía %2$lld sats.",
+  "es": "Escanéalo para copiar la clave del nodo de %1$@. En tu monedero, elige keysend y envía %2$lld sats.",
+  "it": "Scansiona questo codice per copiare la chiave del nodo di %1$@. Nel tuo wallet scegli keysend e invia %2$lld sats.",
+  "fr": "Scannez ce code pour copier la clé du nœud de %1$@. Dans votre portefeuille, choisissez keysend et envoyez %2$lld sats."
+ },
+ "Scan this with your phone to open your wallet for %1$@, then enter %2$lld sats.": {
+  "en": "Scan this with your phone to open your wallet for %1$@, then enter %2$lld sats.",
+  "el": "Σαρώστε τον κωδικό με το τηλέφωνό σας για να ανοίξετε το πορτοφόλι σας για %1$@ και μετά εισαγάγετε %2$lld sats.",
+  "es-MX": "Escanea esto con tu celular para abrir tu billetera para %1$@ y luego ingresa %2$lld sats.",
+  "es": "Escanéalo con el móvil para abrir tu monedero para %1$@ y luego introduce %2$lld sats.",
+  "it": "Scansiona questo codice con il telefono per aprire il wallet per %1$@, poi inserisci %2$lld sats.",
+  "fr": "Scannez ce code avec votre téléphone pour ouvrir votre portefeuille pour %1$@, puis saisissez %2$lld sats."
+ },
+ "Search the Podcast Index": {
+  "en": "Search the Podcast Index",
+  "el": "Αναζήτηση στο Podcast Index",
+  "es-MX": "Buscar en Podcast Index",
+  "es": "Buscar en el Podcast Index",
+  "it": "Cerca nel Podcast Index",
+  "fr": "Rechercher dans le Podcast Index"
+ },
+ "Share links": {
+  "en": "Share links",
+  "el": "Σύνδεσμοι κοινοποίησης",
+  "es-MX": "Enlaces para compartir",
+  "es": "Enlaces para compartir",
+  "it": "Link di condivisione",
+  "fr": "Liens de partage"
+ },
+ "Skip to the content": {
+  "en": "Skip to the content",
+  "el": "Μετάβαση στο περιεχόμενο",
+  "es-MX": "Ir al contenido",
+  "es": "Saltar al contenido",
+  "it": "Vai al contenuto",
+  "fr": "Aller au contenu"
+ },
+ "Sleep timer": {
+  "en": "Sleep timer",
+  "el": "Χρονοδιακόπτης ύπνου",
+  "es-MX": "Temporizador",
+  "es": "Temporizador",
+  "it": "Timer di spegnimento",
+  "fr": "Minuteur de veille"
+ },
+ "Sleep timer when you start listening": {
+  "en": "Sleep timer when you start listening",
+  "el": "Χρονοδιακόπτης ύπνου με την έναρξη της ακρόασης",
+  "es-MX": "Temporizador al empezar a escuchar",
+  "es": "Temporizador al empezar a escuchar",
+  "it": "Timer di spegnimento all'avvio dell'ascolto",
+  "fr": "Minuteur de veille au début de l’écoute"
+ },
+ "Source code of this site": {
+  "en": "Source code of this site",
+  "el": "Πηγαίος κώδικας αυτού του ιστότοπου",
+  "es-MX": "Código fuente de este sitio",
+  "es": "Código fuente de este sitio",
+  "it": "Codice sorgente di questo sito",
+  "fr": "Code source de ce site"
+ },
+ "Space plays and pauses, the arrows skip, and your keyboard's media keys and lock screen work too.": {
+  "en": "Space plays and pauses, the arrows skip, and your keyboard's media keys and lock screen work too.",
+  "el": "Το πλήκτρο διαστήματος ξεκινά και σταματά την αναπαραγωγή, τα βέλη κάνουν μεταπήδηση, και λειτουργούν επίσης τα πλήκτρα πολυμέσων του πληκτρολογίου σας και η οθόνη κλειδώματος.",
+  "es-MX": "La barra espaciadora reproduce y pausa, las flechas saltan, y también funcionan las teclas multimedia de tu teclado y la pantalla bloqueada.",
+  "es": "La barra espaciadora reproduce y pausa, las flechas saltan, y también funcionan las teclas multimedia del teclado y la pantalla de bloqueo.",
+  "it": "Spazio avvia e mette in pausa, le frecce saltano, e funzionano anche i tasti multimediali della tastiera e la schermata di blocco.",
+  "fr": "Espace lance et met en pause la lecture, les flèches font des sauts, et les touches multimédias de votre clavier ainsi que l’écran verrouillé fonctionnent aussi."
+ },
+ "Sync now": {
+  "en": "Sync now",
+  "el": "Συγχρονισμός τώρα",
+  "es-MX": "Sincronizar ahora",
+  "es": "Sincronizar ahora",
+  "it": "Sincronizza ora",
+  "fr": "Synchroniser"
+ },
+ "That file isn't an OPML list or an Akroasi backup.": {
+  "en": "That file isn't an OPML list or an Akroasi backup.",
+  "el": "Αυτό το αρχείο δεν είναι λίστα OPML ούτε αντίγραφο ασφαλείας του Akroasi.",
+  "es-MX": "Ese archivo no es una lista OPML ni una copia de seguridad de Akroasi.",
+  "es": "Ese archivo no es una lista OPML ni una copia de seguridad de Akroasi.",
+  "it": "Questo file non è un elenco OPML né un backup di Akroasi.",
+  "fr": "Ce fichier n’est ni une liste OPML ni une sauvegarde Akroasi."
+ },
+ "The web address of an OPML list works too: every show in it is added.": {
+  "en": "The web address of an OPML list works too: every show in it is added.",
+  "el": "Λειτουργεί και η διεύθυνση web μιας λίστας OPML: προστίθενται όλα τα podcast που περιέχει.",
+  "es-MX": "También funciona la dirección web de una lista OPML: se agregan todos los programas que contiene.",
+  "es": "También sirve la dirección web de una lista OPML: se añaden todos los programas que contiene.",
+  "it": "Funziona anche l'indirizzo web di un elenco OPML: vengono aggiunti tutti i programmi che contiene.",
+  "fr": "L’adresse web d’une liste OPML fonctionne aussi : toutes les émissions qu’elle contient sont ajoutées."
+ },
+ "This page doesn’t exist": {
+  "en": "This page doesn’t exist",
+  "el": "Αυτή η σελίδα δεν υπάρχει",
+  "es-MX": "Esta página no existe",
+  "es": "Esta página no existe",
+  "it": "Questa pagina non esiste",
+  "fr": "Cette page n’existe pas"
+ },
+ "This show has a live stream. Live streams aren't in the episode list yet.": {
+  "en": "This show has a live stream. Live streams aren't in the episode list yet.",
+  "el": "Αυτό το podcast έχει ζωντανή μετάδοση. Οι ζωντανές μεταδόσεις δεν εμφανίζονται ακόμη στη λίστα επεισοδίων.",
+  "es-MX": "Este programa tiene una transmisión en vivo. Las transmisiones en vivo todavía no aparecen en la lista de episodios.",
+  "es": "Este programa tiene una emisión en directo. Las emisiones en directo aún no aparecen en la lista de episodios.",
+  "it": "Questo programma ha una diretta. Le dirette non sono ancora nell'elenco degli episodi.",
+  "fr": "Cette émission propose une diffusion en direct. Les diffusions en direct ne figurent pas encore dans la liste des épisodes."
+ },
+ "Through this site's server, which adds the site's key. Sent only what you type, and whether the Value filter is on. No account, identifier or history.": {
+  "en": "Through this site's server, which adds the site's key. Sent only what you type, and whether the Value filter is on. No account, identifier or history.",
+  "el": "Μέσω του διακομιστή αυτού του ιστότοπου, που προσθέτει το κλειδί του ιστότοπου. Αποστέλλεται μόνο ό,τι πληκτρολογείτε και αν είναι ενεργό το φίλτρο Value. Χωρίς λογαριασμό, αναγνωριστικό ή ιστορικό.",
+  "es-MX": "A través del servidor de este sitio, que agrega la clave del sitio. Solo se envía lo que escribes y si el filtro Value está activado. Sin cuenta, identificador ni historial.",
+  "es": "A través del servidor de este sitio, que añade la clave del sitio. Solo se envía lo que escribes, y si el filtro Value está activado. Ni cuenta, ni identificador, ni historial.",
+  "it": "Tramite il server di questo sito, che aggiunge la chiave del sito. Riceve solo ciò che digiti e se il filtro Value è attivo. Nessun account, identificatore o cronologia.",
+  "fr": "Via le serveur de ce site, qui ajoute la clé du site. Seuls ce que vous tapez et l’état du filtre Value sont envoyés. Aucun compte, identifiant ni historique."
+ },
+ "Turn off and forget the password": {
+  "en": "Turn off and forget the password",
+  "el": "Απενεργοποίηση και διαγραφή κωδικού",
+  "es-MX": "Desactivar y olvidar la contraseña",
+  "es": "Desactivar y olvidar la contraseña",
+  "it": "Disattiva e dimentica la password",
+  "fr": "Désactiver et oublier le mot de passe"
+ },
+ "Welcome to Akroasi": {
+  "en": "Welcome to Akroasi",
+  "el": "Καλώς ήρθατε στο Akroasi",
+  "es-MX": "Te damos la bienvenida a Akroasi",
+  "es": "Te damos la bienvenida a Akroasi",
+  "it": "Benvenuto in Akroasi",
+  "fr": "Bienvenue dans Akroasi"
+ },
+ "When a publisher doesn't let web pages read its feed, this site's own server fetches it for you and keeps nothing.": {
+  "en": "When a publisher doesn't let web pages read its feed, this site's own server fetches it for you and keeps nothing.",
+  "el": "Όταν ένας εκδότης δεν επιτρέπει στις ιστοσελίδες να διαβάζουν τη ροή του, ο διακομιστής αυτού του ιστότοπου την ανακτά για εσάς και δεν κρατά τίποτα.",
+  "es-MX": "Cuando un editor no permite que las páginas web lean su feed, el propio servidor de este sitio lo obtiene por ti y no guarda nada.",
+  "es": "Cuando un editor no permite que las páginas web lean su feed, el propio servidor de este sitio lo obtiene por ti y no guarda nada.",
+  "it": "Quando un editore non consente alle pagine web di leggere il suo feed, il server di questo sito lo recupera per te e non conserva nulla.",
+  "fr": "Quand un éditeur ne permet pas aux pages web de lire son flux, le serveur de ce site le récupère pour vous et ne conserve rien."
+ },
+ "When you share a show or open a shared link, this site's server asks the Podcast Index which show it is. Nothing is kept.": {
+  "en": "When you share a show or open a shared link, this site's server asks the Podcast Index which show it is. Nothing is kept.",
+  "el": "Όταν κοινοποιείτε ένα podcast ή ανοίγετε έναν κοινοποιημένο σύνδεσμο, ο διακομιστής αυτού του ιστότοπου ρωτά το Podcast Index ποιο podcast είναι. Δεν κρατιέται τίποτα.",
+  "es-MX": "Cuando compartes un programa o abres un enlace compartido, el servidor de este sitio le pregunta a Podcast Index de qué programa se trata. No se guarda nada.",
+  "es": "Cuando compartes un programa o abres un enlace compartido, el servidor de este sitio pregunta al Podcast Index de qué programa se trata. No se guarda nada.",
+  "it": "Quando condividi un programma o apri un link condiviso, il server di questo sito chiede al Podcast Index di quale programma si tratta. Non viene conservato nulla.",
+  "fr": "Quand vous partagez une émission ou ouvrez un lien partagé, le serveur de ce site demande au Podcast Index de quelle émission il s’agit. Rien n’est conservé."
+ },
+ "With your own key, straight from your browser. Sent only what you type, and whether the Value filter is on.": {
+  "en": "With your own key, straight from your browser. Sent only what you type, and whether the Value filter is on.",
+  "el": "Με το δικό σας κλειδί, απευθείας από το πρόγραμμα περιήγησής σας. Αποστέλλεται μόνο ό,τι πληκτρολογείτε και αν είναι ενεργό το φίλτρο Value.",
+  "es-MX": "Con tu propia clave, directamente desde tu navegador. Solo se envía lo que escribes y si el filtro Value está activado.",
+  "es": "Con tu propia clave, directamente desde tu navegador. Solo se envía lo que escribes, y si el filtro Value está activado.",
+  "it": "Con la tua chiave, direttamente dal browser. Riceve solo ciò che digiti e se il filtro Value è attivo.",
+  "fr": "Avec votre propre clé, directement depuis votre navigateur. Seuls ce que vous tapez et l’état du filtre Value sont envoyés."
+ },
+ "gPodder-compatible, such as Nextcloud gPodder Sync. HTTPS only. Your password is kept in this browser and sent only to your server.": {
+  "en": "gPodder-compatible, such as Nextcloud gPodder Sync. HTTPS only. Your password is kept in this browser and sent only to your server.",
+  "el": "Συμβατός με gPodder, όπως το Nextcloud gPodder Sync. Μόνο HTTPS. Ο κωδικός σας φυλάσσεται σε αυτό το πρόγραμμα περιήγησης και αποστέλλεται μόνο στον διακομιστή σας.",
+  "es-MX": "Compatible con gPodder, como Nextcloud gPodder Sync. Solo HTTPS. Tu contraseña se guarda en este navegador y se envía solo a tu servidor.",
+  "es": "Compatible con gPodder, como Nextcloud gPodder Sync. Solo HTTPS. Tu contraseña se guarda en este navegador y solo se envía a tu servidor.",
+  "it": "Compatibile con gPodder, come Nextcloud gPodder Sync. Solo HTTPS. La password viene conservata in questo browser e inviata solo al tuo server.",
+  "fr": "Compatible gPodder, par exemple Nextcloud gPodder Sync. HTTPS uniquement. Votre mot de passe est conservé dans ce navigateur et n’est envoyé qu’à votre serveur."
+ },
+ "iCloud sync is in the Apple apps only: a web page can't reach your iCloud. Use your own server below, or move your library with a backup.": {
+  "en": "iCloud sync is in the Apple apps only: a web page can't reach your iCloud. Use your own server below, or move your library with a backup.",
+  "el": "Ο συγχρονισμός iCloud υπάρχει μόνο στις εφαρμογές της Apple: μια ιστοσελίδα δεν έχει πρόσβαση στο iCloud σας. Χρησιμοποιήστε τον δικό σας διακομιστή παρακάτω ή μεταφέρετε τη βιβλιοθήκη σας με ένα αντίγραφο ασφαλείας.",
+  "es-MX": "La sincronización con iCloud solo está en las apps de Apple: una página web no puede acceder a tu iCloud. Usa tu propio servidor abajo, o mueve tu biblioteca con una copia de seguridad.",
+  "es": "La sincronización con iCloud solo está en las apps de Apple: una página web no puede acceder a tu iCloud. Usa tu propio servidor de más abajo o traslada tu biblioteca con una copia de seguridad.",
+  "it": "La sincronizzazione iCloud è disponibile solo nelle app Apple: una pagina web non può accedere al tuo iCloud. Usa il tuo server qui sotto, oppure trasferisci la libreria con un backup.",
+  "fr": "La synchronisation iCloud est réservée aux apps Apple : une page web ne peut pas accéder à votre iCloud. Utilisez votre propre serveur ci-dessous, ou transférez votre bibliothèque avec une sauvegarde."
+ },
+ "Widgets, Siri, Apple Watch, downloads and captions are in the apps. CarPlay is coming with the next iPhone update.": {
+  "en": "Widgets, Siri, Apple Watch, downloads and captions are in the apps. CarPlay is coming with the next iPhone update.",
+  "el": "Τα widgets, το Siri, το Apple Watch, οι λήψεις και οι υπότιτλοι υπάρχουν στις εφαρμογές. Το CarPlay έρχεται με την επόμενη ενημέρωση για iPhone.",
+  "es-MX": "Los widgets, Siri, el Apple Watch, las descargas y los subtítulos están en las apps. CarPlay llega con la próxima actualización para iPhone.",
+  "es": "Los widgets, Siri, el Apple Watch, las descargas y los subtítulos están en las apps. CarPlay llega con la próxima actualización de iPhone.",
+  "it": "Widget, Siri, Apple Watch, download e sottotitoli sono nelle app. CarPlay arriva con il prossimo aggiornamento per iPhone.",
+  "fr": "Les widgets, Siri, l’Apple Watch, les téléchargements et les sous-titres sont dans les apps. CarPlay arrive avec la prochaine mise à jour pour iPhone."
+ }
+}

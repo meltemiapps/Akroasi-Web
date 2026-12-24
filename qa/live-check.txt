@@ -1,0 +1,24 @@
+chrome: Listen Now with popular Greek shows: ok
+chrome: Greek search: ok
+chrome: preview and follow: ok
+chrome: play the newest episode of a popular show: ok
+chrome: share link https://akroasi.online/show/3824199
+chrome: share link with preview: ok
+chrome: hosts akroasi.online artwork.captivate.fm cdn.simplecast.com d3t3ozftmdmh3i.cloudfront.net feeds.simplecast.com image.simplecastcdn.com is1-ssl.mzstatic.com itunes.apple.com media.rss.com podcast.skai.gr
+chrome: console errors none
+webkit: Listen Now with popular Greek shows: ok
+webkit: Greek search: ok
+webkit: preview and follow: ok
+webkit: play the newest episode of a popular show: ok
+webkit: share link https://akroasi.online/show/3824199
+webkit: share link with preview: ok
+webkit: hosts akroasi.online artwork.captivate.fm cdn.simplecast.com d3t3ozftmdmh3i.cloudfront.net feeds.simplecast.com image.simplecastcdn.com is1-ssl.mzstatic.com itunes.apple.com media.rss.com podcast.skai.gr
+webkit: console errors none
+firefox: Listen Now with popular Greek shows: ok
+firefox: Greek search: ok
+firefox: preview and follow: ok
+firefox: play the newest episode of a popular show: ok
+firefox: share link https://akroasi.online/show/3824199
+firefox: share link with preview: ok
+firefox: hosts akroasi.online artwork.captivate.fm cdn.simplecast.com d3t3ozftmdmh3i.cloudfront.net feeds.simplecast.com image.simplecastcdn.com is1-ssl.mzstatic.com itunes.apple.com media.rss.com podcast.skai.gr
+firefox: console errors none

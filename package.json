@@ -1,0 +1,41 @@
+{
+  "name": "akroasi-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Akroasi for the web: akroasi.online",
+  "license": "GPL-3.0-or-later",
+  "author": "Meltemi Apps Ltd",
+  "type": "module",
+  "sideEffects": [
+    "./src/main.js",
+    "*.css"
+  ],
+  "scripts": {
+    "strings": "node scripts/strings.mjs",
+    "build": "node scripts/build.mjs",
+    "build:test": "node scripts/build.mjs test",
+    "dev": "node scripts/build.mjs test && wrangler dev --port 8788 --assets dist/test --var TEST_PUBLISHER:http://127.0.0.1:8790",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "deploy": "npm run lint && npm test && npm run build && wrangler deploy",
+    "deploy:www": "wrangler deploy -c wrangler.www.jsonc"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.66.0",
+    "esbuild": "0.28.2",
+    "eslint": "10.17.0",
+    "fake-indexeddb": "6.2.9",
+    "globals": "17.15.0",
+    "jsdom": "31.2.0",
+    "lighthouse": "13.9.1",
+    "lucide-static": "1.91.0",
+    "sharp": "0.35.6",
+    "vitest": "5.1.2",
+    "wrangler": "4.177.0"
+  },
+  "dependencies": {
+    "qrcode-generator": "2.0.4"
+  }
+}
