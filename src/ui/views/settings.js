@@ -119,7 +119,7 @@ const PAGES = {
         ['zap', t('Podcasting 2.0 and Value 4 Value'), t('Credits, soundbites and boosts through your own wallet.')],
         ['code', t('Open source'), t('Import and export OPML, or add any show by its RSS link.')],
       ]),
-      h('p.note', null, link('/apps', '', t('Widgets, Siri, Apple Watch, downloads and captions are in the apps. CarPlay is coming with the next iPhone update.'))));
+      h('p.note', null, link('/apps', '', t('Widgets, Siri, Apple Watch, downloads and captions are in the apps. CarPlay comes with the iPhone app.'))));
   }, { title: t('Features') }),
 
   privacy: () => page(() => {

@@ -223,8 +223,7 @@ test('every page of the site renders', async ({ page }) => {
   }
   await page.goto('/apps')
   const carplay = page.locator('.platform', { has: page.getByRole('heading', { name: 'CarPlay' }) })
-  await expect(carplay).toContainText('Coming with the next iPhone update')
-  await expect(carplay.locator('.badge-link')).toHaveCount(0)
+  await expect(carplay.locator('.badge-link')).toHaveCount(1)
   await page.goto('/source')
   await expect(page.locator('main').getByRole('link', { name: 'This website and web player on GitHub' })).toHaveAttribute('href', 'https://github.com/meltemiapps/Akroasi-Web')
   await expect(page.locator('footer').getByRole('link', { name: 'GitHub' })).toBeVisible()

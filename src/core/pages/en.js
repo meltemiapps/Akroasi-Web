@@ -15,24 +15,24 @@ export default {
       'Podcasting 2.0: people, locations, soundbites, funding links, locked feeds and live items.',
       'Value 4 Value: send a Boost to the people behind a show from your own Lightning wallet.',
       'In English, Greek, Spanish (Spain and Mexico), Italian and French.') + `
-    <h2>The web player</h2><p>This site is Akroasi itself, in any modern browser on a phone, tablet or computer. It keeps your library in your browser, works with your keyboard's media keys and your phone's lock screen, opens offline with your library, and can be installed like an app. A few things only the apps can do: iCloud sync, downloads, captions made on your device, widgets, Siri and Apple Watch. CarPlay is coming with the next iPhone update. <a href="/apps">See every platform</a>.</p>
+    <h2>The web player</h2><p>This site is Akroasi itself, in any modern browser on a phone, tablet or computer. It keeps your library in your browser, works with your keyboard's media keys and your phone's lock screen, opens offline with your library, and can be installed like an app. A few things only the apps can do: iCloud sync, downloads, captions made on your device, widgets, Siri and Apple Watch. CarPlay comes with the iPhone app. <a href="/apps">See every platform</a>.</p>
     <h2>Privacy</h2><p>Akroasi collects no data. Your shows, history and settings stay on your device. Search sends only the words you type. Podcast files come straight from each publisher, with no account, cookies or device identifier. <a href="/privacy">Read the privacy policy</a>.</p>
     <h2>Value 4 Value</h2><p>A Boost is a voluntary thank-you from you to a podcast's creators. Akroasi opens your own wallet with the creators' details; the payment happens there. Akroasi never handles, holds or takes a share of any money, sells nothing and unlocks nothing.</p>
     <h2>Open source</h2><p>Akroasi is free software under the GNU General Public License, version 3 or later. ${out(APPLE_SOURCE, 'The app\'s source is on GitHub')}, and <a href="/source">this site's source</a> can be downloaded here.</p>
     <h2>Who makes it</h2><p>Meltemi Apps Ltd, London. ${out('https://meltemiapps.co.uk/akroasi/', 'meltemiapps.co.uk/akroasi')} · ${mail}</p>`],
 
-  apps: ['Get Akroasi', 'Akroasi for iPhone, iPad, Mac and Apple TV on the App Store, with Apple Watch, and on the web in any modern browser. CarPlay is coming with the next iPhone update.',
+  apps: ['Get Akroasi', 'Akroasi for iPhone, iPad, Mac and Apple TV on the App Store, with Apple Watch, and on the web in any modern browser. CarPlay comes with the iPhone app.',
     `<p class="lead">Free everywhere, with no ads, no account and no tracking.</p>` + platforms([
       ['iPhone and iPad', 'iOS 26 and iPadOS 26 or later. Downloads, widgets, Siri, captions made on your device and iCloud sync.', badge('download-on-the-app-store', L, 'Download on the App Store')],
       ['Mac', 'macOS 26 or later.', badge('download-on-the-mac-app-store', L, 'Download on the Mac App Store')],
       ['Apple TV', 'tvOS 26 or later. Your library on the big screen through your iCloud.', badge('download-on-apple-tv', L, 'Download on Apple TV')],
       ['Apple Watch', 'A remote for your iPhone, with chapters and complications. Included with the iPhone app.', badge('download-on-the-app-store', L, 'Download on the App Store')],
-      ['CarPlay', 'Up Next, your shows, downloads and stations on the car\'s screen.', soon('Coming with the next iPhone update')],
+      ['CarPlay', 'Up Next, your shows, downloads and stations on the car\'s screen.', badge('download-on-the-app-store', L, 'Download on the App Store')],
       ['Web', 'This site, in a current Safari, Chrome, Edge or Firefox on a computer, phone or tablet.', '<a class="prime" href="/">Open the player</a>'],
       ['LG and Samsung TVs', 'For LG webOS and Samsung Tizen smart TVs.', soon('Coming soon')],
       ['Android', 'For Android phones and tablets.', soon('Coming soon')],
     ]) + `<h2>Put the player on your home screen</h2>` + list('<b>iPhone and iPad:</b> in Safari tap Share, then Add to Home Screen.', '<b>Android:</b> in Chrome open the menu, then Add to Home screen or Install app.', '<b>Mac:</b> in Safari choose File, then Add to Dock.', '<b>Computer with Chrome or Edge:</b> use the install button in the address bar.') +
-    `<h2>What only the apps can do</h2><p>A web page can't do everything an app can. These need the App Store app: iCloud sync, downloads for listening offline, captions made on your device, widgets, Siri and Shortcuts, and Apple Watch. CarPlay is coming with the next iPhone update. Everything else is here.</p>`],
+    `<h2>What only the apps can do</h2><p>A web page can't do everything an app can. These need the App Store app: iCloud sync, downloads for listening offline, captions made on your device, widgets, Siri and Shortcuts, and Apple Watch. CarPlay comes with the iPhone app. Everything else is here.</p>`],
 
   privacy: ['Privacy Policy', 'Akroasi collects no data. No accounts, advertising, analytics, cookies or tracking, on the web or in the apps.',
     `<p class="lead">In short: Akroasi collects no data. It has no accounts, advertising, analytics, cookies or tracking. Your library stays in your browser, and Meltemi Apps Ltd keeps nothing about you.</p>

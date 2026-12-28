@@ -519,12 +519,12 @@
   "it": "La sincronizzazione iCloud è disponibile solo nelle app Apple: una pagina web non può accedere al tuo iCloud. Usa il tuo server qui sotto, oppure trasferisci la libreria con un backup.",
   "fr": "La synchronisation iCloud est réservée aux apps Apple : une page web ne peut pas accéder à votre iCloud. Utilisez votre propre serveur ci-dessous, ou transférez votre bibliothèque avec une sauvegarde."
  },
- "Widgets, Siri, Apple Watch, downloads and captions are in the apps. CarPlay is coming with the next iPhone update.": {
-  "en": "Widgets, Siri, Apple Watch, downloads and captions are in the apps. CarPlay is coming with the next iPhone update.",
-  "el": "Τα widgets, το Siri, το Apple Watch, οι λήψεις και οι υπότιτλοι υπάρχουν στις εφαρμογές. Το CarPlay έρχεται με την επόμενη ενημέρωση για iPhone.",
-  "es-MX": "Los widgets, Siri, el Apple Watch, las descargas y los subtítulos están en las apps. CarPlay llega con la próxima actualización para iPhone.",
-  "es": "Los widgets, Siri, el Apple Watch, las descargas y los subtítulos están en las apps. CarPlay llega con la próxima actualización de iPhone.",
-  "it": "Widget, Siri, Apple Watch, download e sottotitoli sono nelle app. CarPlay arriva con il prossimo aggiornamento per iPhone.",
-  "fr": "Les widgets, Siri, l’Apple Watch, les téléchargements et les sous-titres sont dans les apps. CarPlay arrive avec la prochaine mise à jour pour iPhone."
+ "Widgets, Siri, Apple Watch, downloads and captions are in the apps. CarPlay comes with the iPhone app.": {
+  "en": "Widgets, Siri, Apple Watch, downloads and captions are in the apps. CarPlay comes with the iPhone app.",
+  "el": "Τα widgets, το Siri, το Apple Watch, οι λήψεις και οι υπότιτλοι υπάρχουν στις εφαρμογές. Το CarPlay περιλαμβάνεται στην εφαρμογή για iPhone.",
+  "es-MX": "Los widgets, Siri, el Apple Watch, las descargas y los subtítulos están en las apps. CarPlay viene incluido en la app para iPhone.",
+  "es": "Los widgets, Siri, el Apple Watch, las descargas y los subtítulos están en las apps. CarPlay viene incluido en la app para iPhone.",
+  "it": "Widget, Siri, Apple Watch, download e sottotitoli sono nelle app. CarPlay è incluso in Akroasi per iPhone.",
+  "fr": "Les widgets, Siri, l’Apple Watch, les téléchargements et les sous-titres sont dans les apps. CarPlay est inclus dans l’app pour iPhone."
  }
 }

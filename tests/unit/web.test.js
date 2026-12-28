@@ -173,19 +173,19 @@ describe('words', () => {
       expect(pageText('terms', lang).html).toContain('17618449')
       expect(pageText('support', lang).html).toContain('support@meltemiapps.co.uk')
       expect(pageText('apps', lang).html).toContain('id6843207599')
-      // CarPlay waits for the next iPhone version: a label, no App Store badge.
+      // CarPlay is in the iPhone app since 1.1.1: an App Store badge, no "coming" label.
       const carplay = pageText('apps', lang).html.split('<div class="platform card">').find((x) => x.includes('<h2>CarPlay</h2>'))
-      expect(carplay, lang).toContain('class="soon"')
-      expect(carplay, lang).not.toContain('badge-link')
+      expect(carplay, lang).not.toContain('class="soon"')
+      expect(carplay, lang).toContain('badge-link')
       expect(pageText('source', lang).html).toContain('https://github.com/meltemiapps/Akroasi-Web')
     }
-    // Wherever a page names CarPlay, it says it comes with the next iPhone update (or it is the row's heading or Apple's trademark line).
-    const COMING = { en: 'next iPhone update', el: 'επόμενη ενημέρωση για iPhone', 'es-MX': 'próxima actualización para iPhone', es: 'próxima actualización de iPhone', it: 'prossimo aggiornamento per iPhone', fr: 'prochaine mise à jour pour iPhone' }
+    // Wherever a page names CarPlay, it says it comes with the iPhone app (or it is the row's heading or Apple's trademark line).
+    const INCLUDED = { en: 'comes with the iPhone app', el: 'περιλαμβάνεται στην εφαρμογή για iPhone', 'es-MX': 'incluido en la app para iPhone', es: 'incluido en la app para iPhone', it: 'incluso in Akroasi per iPhone', fr: 'inclus dans l’app pour iPhone' }
     for (const [lang] of LANGUAGES) for (const name of ['about', 'apps']) {
       const p = pageText(name, lang)
       for (const text of [p.description, ...p.html.split(/(?<=[.!?。])\s+/)]) {
         if (!text.includes('CarPlay') || text.includes('<h2>CarPlay</h2>') || text.includes('Apple Inc')) continue
-        expect(text, `${lang} ${name}`).toContain(COMING[lang])
+        expect(text, `${lang} ${name}`).toContain(INCLUDED[lang])
       }
     }
     expect(pageText('support', 'es').title).toBe('Soporte')

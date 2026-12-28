@@ -2557,13 +2557,13 @@ export const STRINGS = {
   "it": "Chi riceve cosa",
   "fr": "Qui reçoit quoi"
  },
- "Widgets, Siri, Apple Watch, downloads and captions are in the apps. CarPlay is coming with the next iPhone update.": {
-  "en": "Widgets, Siri, Apple Watch, downloads and captions are in the apps. CarPlay is coming with the next iPhone update.",
-  "el": "Τα widgets, το Siri, το Apple Watch, οι λήψεις και οι υπότιτλοι υπάρχουν στις εφαρμογές. Το CarPlay έρχεται με την επόμενη ενημέρωση για iPhone.",
-  "es-MX": "Los widgets, Siri, el Apple Watch, las descargas y los subtítulos están en las apps. CarPlay llega con la próxima actualización para iPhone.",
-  "es": "Los widgets, Siri, el Apple Watch, las descargas y los subtítulos están en las apps. CarPlay llega con la próxima actualización de iPhone.",
-  "it": "Widget, Siri, Apple Watch, download e sottotitoli sono nelle app. CarPlay arriva con il prossimo aggiornamento per iPhone.",
-  "fr": "Les widgets, Siri, l’Apple Watch, les téléchargements et les sous-titres sont dans les apps. CarPlay arrive avec la prochaine mise à jour pour iPhone."
+ "Widgets, Siri, Apple Watch, downloads and captions are in the apps. CarPlay comes with the iPhone app.": {
+  "en": "Widgets, Siri, Apple Watch, downloads and captions are in the apps. CarPlay comes with the iPhone app.",
+  "el": "Τα widgets, το Siri, το Apple Watch, οι λήψεις και οι υπότιτλοι υπάρχουν στις εφαρμογές. Το CarPlay περιλαμβάνεται στην εφαρμογή για iPhone.",
+  "es-MX": "Los widgets, Siri, el Apple Watch, las descargas y los subtítulos están en las apps. CarPlay viene incluido en la app para iPhone.",
+  "es": "Los widgets, Siri, el Apple Watch, las descargas y los subtítulos están en las apps. CarPlay viene incluido en la app para iPhone.",
+  "it": "Widget, Siri, Apple Watch, download e sottotitoli sono nelle app. CarPlay è incluso in Akroasi per iPhone.",
+  "fr": "Les widgets, Siri, l’Apple Watch, les téléchargements et les sous-titres sont dans les apps. CarPlay est inclus dans l’app pour iPhone."
  },
  "With your own key, straight from your browser. Sent only what you type, and whether the Value filter is on.": {
   "en": "With your own key, straight from your browser. Sent only what you type, and whether the Value filter is on.",
