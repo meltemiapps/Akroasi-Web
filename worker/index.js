@@ -2,7 +2,8 @@
 // status (and link preview) for the player's page addresses; reading a public feed, chapter list, transcript or OPML
 // list for a browser that the publisher doesn't allow to; signing Podcast Index searches with the site's key, which
 // never reaches a browser; and, only for gPodder servers that don't allow web pages, passing sync requests on.
-// It stores nothing and logs nothing. Audio never comes through here.
+// It keeps nothing about visitors and logs nothing. Audio never comes through here. The one thing it keeps is the
+// link preview of a public show or episode (title, description, picture), at Cloudflare's edge for a week.
 const PAGES = /^\/(?:search|library(?:\/(?:episodes|clips))?|stations|station\/[\w-]+|settings(?:\/[\w-]+)?|now|show\/[\w.-]+|episode\/[\w.-]+|about|apps|privacy|support|terms|licence|source|third-party)\/?$/i
 const PRIVATE = /^\/(?:search|library|stations|station|settings|now)\b/
 const MAX_BYTES = 6 * 1024 * 1024
@@ -79,10 +80,14 @@ async function readAll(body, limit) {
   return bytes
 }
 
-export function decode(bytes, contentType) {
+function decoderFor(bytes, contentType) {
   const start = new TextDecoder('latin1').decode(bytes.slice(0, 300))
   const charset = (/<\?xml[^>]*encoding=["']([\w-]+)["']/i.exec(start) || /charset=["']?([\w-]+)/i.exec(contentType || '') || [0, 'utf-8'])[1]
-  try { return new TextDecoder(charset).decode(bytes) } catch (e) { return new TextDecoder().decode(bytes) }
+  try { return new TextDecoder(charset) } catch (e) { return new TextDecoder() }
+}
+
+export function decode(bytes, contentType) {
+  return decoderFor(bytes, contentType).decode(bytes)
 }
 
 /** The publisher's bytes, unchanged, with its status, validators and final address in our own headers. */
@@ -156,17 +161,115 @@ const fromBase64URL = (s) => {
   try { return new TextDecoder('utf-8', { fatal: true }).decode(Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((s.length + 3) % 4)), (c) => c.charCodeAt(0))) } catch (e) { return null }
 }
 const entity = (s) => String(s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]*>/g, ' ').replace(/&(amp|lt|gt|quot|apos|#39|#x27);/g, (m, k) => ({ amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", '#39': "'", '#x27': "'" })[k]).replace(/\s+/g, ' ').trim()
+const tag = (src, name) => { const m = new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, 'i').exec(src); return m ? entity(m[1]) : '' }
+const image = (src) => { const m = /<itunes:image[^>]*href=["']([^"']+)["']/i.exec(src) || /<image>[\s\S]*?<url>([^<]+)<\/url>/i.exec(src); return m ? entity(m[1]) : '' }
+const guidForms = (guid) => [guid, guid.replace(/&/g, '&amp;')].filter((g, i, a) => g && a.indexOf(g) === i)
+
+/** Where the <item> that holds position `before` begins, or -1. */
+function itemStart(text, before) {
+  for (let at = before; at >= 0; at -= 1) {
+    at = Math.max(text.lastIndexOf('<item', at), text.lastIndexOf('<ITEM', at))
+    if (at < 0) return -1
+    if (/[\s>]/.test(text[at + 5] || '')) return at
+  }
+  return -1
+}
+
+/** The one <item> with this guid. Found by looking for the guid itself, never by cutting the whole feed into items:
+ *  a feed can hold thousands, and a crawler asks for each of them. */
+function findItem(text, guid) {
+  let loose = null, tries = 0
+  for (const g of guidForms(guid)) {
+    for (let at = text.indexOf(g); at >= 0 && tries < 40; at = text.indexOf(g, at + 1), tries += 1) {
+      const from = itemStart(text, at)
+      if (from < 0) continue
+      const close = text.indexOf('</item>', from)
+      if (close >= 0 && close < at) continue
+      const item = text.slice(from, close < 0 ? undefined : close)
+      if (tag(item, 'guid') === guid) return item
+      if (!loose) loose = item
+    }
+  }
+  return loose
+}
+
 /** Title, description and picture from the top of a feed, read with patterns: a preview needs no more. */
 export function feedSummary(text, guid) {
-  const tag = (src, name) => { const m = new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, 'i').exec(src); return m ? entity(m[1]) : '' }
-  const image = (src) => { const m = /<itunes:image[^>]*href=["']([^"']+)["']/i.exec(src) || /<image>[\s\S]*?<url>([^<]+)<\/url>/i.exec(src); return m ? entity(m[1]) : '' }
-  const channel = text.split(/<item[\s>]/i)[0]
+  const first = text.search(/<item[\s>]/i)
+  const channel = first < 0 ? text : text.slice(0, first)
   const out = { title: tag(channel, 'title'), description: tag(channel, 'description') || tag(channel, 'itunes:summary'), image: image(channel), show: '' }
   if (guid) {
-    const item = text.split(/<item[\s>]/i).slice(1).find((x) => entity(tag(x, 'guid')) === guid || x.includes(guid))
+    const item = findItem(text, guid)
     if (item) Object.assign(out, { show: out.title, title: tag(item, 'title'), description: tag(item, 'description') || tag(item, 'itunes:summary') || out.description, image: image(item) || out.image })
   }
   return out
+}
+
+/** Stops the reading at the first episode: a show's preview is all above it. */
+const untilFirstItem = () => (piece, tail) => /<item[\s>]/i.test(tail.slice(-6) + piece)
+
+/** Stops the reading once the episode with this guid has been read to its end. */
+function untilItem(guid) {
+  const forms = guidForms(guid)
+  let seen = false, carry = ''
+  return (piece, tail) => {
+    if (!seen) {
+      const w = tail + piece
+      let at = -1
+      for (const g of forms) { const i = w.indexOf(g); if (i >= 0 && (at < 0 || i < at)) at = i }
+      if (at < 0) return false
+      seen = true
+      const rest = w.slice(at)
+      if (rest.includes('</item>')) return true
+      carry = rest.slice(-6)
+      return false
+    }
+    const w = carry + piece
+    if (w.includes('</item>')) return true
+    carry = w.slice(-6)
+    return false
+  }
+}
+
+/** A feed as text, read only as far as `enough` needs. Null when it is too large. */
+async function readText(r, enough) {
+  const reader = r.body.getReader(), parts = []
+  let size = 0, dec = null, tail = ''
+  for (;;) {
+    const { done, value } = await reader.read()
+    if (done) break
+    size += value.length
+    if (size > MAX_BYTES) { reader.cancel().catch(() => {}); return null }
+    if (!dec) dec = decoderFor(value, r.headers.get('content-type'))
+    const piece = dec.decode(value, { stream: true })
+    parts.push(piece)
+    if (enough(piece, tail)) { reader.cancel().catch(() => {}); return parts.join('') }
+    tail = (tail + piece).slice(-600)
+  }
+  if (dec) parts.push(dec.decode())
+  return parts.join('')
+}
+
+// A preview is worked out once and then kept at Cloudflare's edge, so that a crawler asking for every episode of a
+// show doesn't make the Worker read that show's feed again each time.
+const KEEP = 7 * 24 * 3600, KEEP_NOTHING = 3600
+
+async function remembered(origin, kind, id, ctx, work) {
+  const cache = (typeof caches !== 'undefined' && caches.default) || null
+  const key = cache && new Request(`${origin}/.preview/${kind}/${id}`)
+  if (cache) {
+    const kept = await cache.match(key).catch(() => null)
+    if (kept) {
+      try { const p = await kept.json(); return p && p.title ? p : null } catch (e) { /* worked out again below */ }
+    }
+  }
+  const p = await work()
+  if (cache) {
+    const has = Boolean(p && p.title)
+    const put = cache.put(key, new Response(JSON.stringify(has ? p : {}), { headers: { 'content-type': 'application/json', 'cache-control': `public, max-age=${has ? KEEP : KEEP_NOTHING}` } })).catch(() => {})
+    if (ctx && ctx.waitUntil) ctx.waitUntil(put)
+  }
+  return p
 }
 
 async function preview(env, kind, id, signal) {
@@ -180,9 +283,8 @@ async function preview(env, kind, id, signal) {
   if (!url || (kind === 'episode' && !guid)) return null
   const got = await open(url, { accept: 'application/rss+xml, application/xml' }, signal).catch(() => null)
   if (!got || !got.r.ok || !got.r.body) return null
-  const bytes = await readAll(got.r.body, MAX_BYTES).catch(() => null)
-  if (!bytes) return null
-  const text = decode(bytes, got.r.headers.get('content-type'))
+  const text = await readText(got.r, guid ? untilItem(guid) : untilFirstItem()).catch(() => null)
+  if (!text) return null
   return isFeedText(text) ? feedSummary(text, guid) : null
 }
 
@@ -203,7 +305,7 @@ class Meta {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url)
     testPublisher = env.TEST_PUBLISHER && /^http:\/\/(localhost|127\.0\.0\.1):\d+$/.test(env.TEST_PUBLISHER) ? env.TEST_PUBLISHER : null
     if (url.pathname === '/license' || url.pathname === '/license.html') return Response.redirect(url.origin + '/licence' + url.search, 301)
@@ -238,7 +340,7 @@ export default {
     if (!known || !shared || request.method === 'HEAD') return out
     const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 5000)
     try {
-      const p = await preview(env, shared[1], shared[2], stop.signal)
+      const p = await remembered(url.origin, shared[1], shared[2], ctx, () => preview(env, shared[1], shared[2], stop.signal))
       if (!p || !p.title) return out
       headers.set('cache-control', 'public, max-age=600')
       return new HTMLRewriter().on('title, meta', new Meta(p, url.origin + url.pathname)).transform(new Response(out.body, { status: out.status, headers }))
