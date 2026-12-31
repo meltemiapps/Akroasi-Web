@@ -272,15 +272,31 @@ async function remembered(origin, kind, id, ctx, work) {
   return p
 }
 
-async function preview(env, kind, id, signal) {
+/** A preview from what the index says about a show or an episode. */
+const fromEntry = (kind, f) => {
+  if (!f || Array.isArray(f) || !f.title) return null
+  return kind === 'show' ? { title: f.title, description: f.description, image: f.artwork || f.image } : { title: f.title, show: f.feedTitle, description: f.description, image: f.image || f.feedImage }
+}
+
+/** One small question to the index in place of reading a publisher's whole feed. An address with a query is never
+ *  sent: the query may be a listener's own key to a private feed. */
+async function fromIndex(env, kind, url, guid, signal) {
+  if (url.search || !env.PODCASTINDEX_API_KEY) return null
+  const j = await search(env, kind === 'show' ? { kind: 'feedurl', url: url.href } : { kind: 'episodeguid', url: url.href, guid }, signal).catch(() => null)
+  return fromEntry(kind, j && (kind === 'show' ? j.feed : j.episode))
+}
+
+export async function preview(env, kind, id, signal) {
   if (/^\d+$/.test(id)) {
     const j = await search(env, { kind: kind === 'show' ? 'feedid' : 'episodeid', id }, signal).catch(() => null)
-    const f = j && (kind === 'show' ? j.feed : j.episode)
-    if (!f || !f.title) return null
-    return kind === 'show' ? { title: f.title, description: f.description, image: f.artwork || f.image } : { title: f.title, show: f.feedTitle, description: f.description, image: f.image || f.feedImage }
+    return fromEntry(kind, j && (kind === 'show' ? j.feed : j.episode))
   }
   const [a, b] = id.split('.'), url = publicURL(fromBase64URL(a)), guid = kind === 'episode' ? fromBase64URL(b) : null
   if (!url || (kind === 'episode' && !guid)) return null
+  // The index first. The feed itself is read only when the index doesn't know the show or the episode: reading and
+  // decoding megabytes of feed for every episode a crawler asks about is what used up the Worker's processing time.
+  const known = await fromIndex(env, kind, url, guid, signal)
+  if (known) return known
   const got = await open(url, { accept: 'application/rss+xml, application/xml' }, signal).catch(() => null)
   if (!got || !got.r.ok || !got.r.body) return null
   const text = await readText(got.r, guid ? untilItem(guid) : untilFirstItem()).catch(() => null)

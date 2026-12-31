@@ -1,7 +1,7 @@
 // @vitest-environment node
 // The Worker: what it will fetch, what it passes back, and who may ask.
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import worker, { publicURL, sameSite, isFeedText, decode, feedSummary, search } from '../../worker/index.js'
+import worker, { publicURL, sameSite, isFeedText, decode, feedSummary, search, preview } from '../../worker/index.js'
 import { sha1Hex } from '../../src/core/sha1.js'
 
 afterEach(() => vi.unstubAllGlobals())
@@ -83,6 +83,31 @@ describe('share links', () => {
   it('summarises an episode from its feed', () => {
     const s = feedSummary('<rss><channel><title>Show</title><item><title>One</title><guid>g1</guid><description>First</description></item><item><title>Two</title><guid>g2</guid></item></channel></rss>', 'g2')
     expect(s).toMatchObject({ title: 'Two', show: 'Show' })
+  })
+  const id = (s) => btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
+  it('asks the index about an episode before reading the feed', async () => {
+    const asked = []
+    vi.stubGlobal('fetch', vi.fn(async (url) => {
+      asked.push(String(url))
+      if (String(url).startsWith('https://api.podcastindex.org/')) return new Response(JSON.stringify({ status: 'true', episode: { title: 'Two', feedTitle: 'Show', description: '<p>Second</p>', feedImage: 'https://img.example.com/a.jpg' } }), { headers: { 'content-type': 'application/json' } })
+      throw new Error('the feed must not be read')
+    }))
+    const p = await preview(env, 'episode', id('https://feeds.example.com/rss') + '.' + id('g2'))
+    expect(p).toMatchObject({ title: 'Two', show: 'Show', image: 'https://img.example.com/a.jpg' })
+    expect(asked).toHaveLength(1)
+    expect(asked[0]).toContain('/episodes/byguid?guid=g2&feedurl=https%3A%2F%2Ffeeds.example.com%2Frss')
+  })
+  it('reads the feed when the index does not know the episode', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (url) => String(url).startsWith('https://api.podcastindex.org/')
+      ? new Response(JSON.stringify({ status: 'true', episode: [] }), { headers: { 'content-type': 'application/json' } })
+      : new Response('<rss><channel><title>Show</title><item><title>One</title><guid>g1</guid></item><item><title>Two</title><guid>g2</guid></item></channel></rss>', { headers: { 'content-type': 'application/rss+xml' } })))
+    expect(await preview(env, 'episode', id('https://feeds.example.com/rss') + '.' + id('g2'))).toMatchObject({ title: 'Two', show: 'Show' })
+  })
+  it('never sends an address with a query to the index', async () => {
+    const asked = []
+    vi.stubGlobal('fetch', vi.fn(async (url) => { asked.push(String(url)); return new Response('<rss><channel><title>Mine</title><item><title>One</title><guid>g1</guid></item></channel></rss>', { headers: { 'content-type': 'application/rss+xml' } }) }))
+    expect(await preview(env, 'show', id('https://feeds.example.com/private?auth=abc'))).toMatchObject({ title: 'Mine' })
+    expect(asked).toEqual(['https://feeds.example.com/private?auth=abc'])
   })
   it('serves the player for its pages and a 404 for unknown ones', async () => {
     expect((await worker.fetch(new Request(site + '/library/episodes'), env)).status).toBe(200)
