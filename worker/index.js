@@ -345,7 +345,8 @@ export default {
       } catch (e) { return answer('unavailable', 502) } finally { clearTimeout(timer); stop.abort() }
     }
     if (request.method !== 'GET' && request.method !== 'HEAD') return answer('not allowed', 405)
-    if (/\.\w{1,8}$/.test(url.pathname)) return answer('not found', 404)
+    // A missing file is a 404. A share link is not a file, though a short episode id can end like one (".UEMyMDY4").
+    if (/\.\w{1,8}$/.test(url.pathname) && !/^\/(?:show|episode)\//i.test(url.pathname)) return answer('not found', 404)
     // The player draws its own pages; an address it doesn't know still gets the player, with a 404.
     const page = await env.ASSETS.fetch(new Request(new URL('/', url), { headers: request.headers }))
     const headers = new Headers(page.headers)

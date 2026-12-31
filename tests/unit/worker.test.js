@@ -109,6 +109,11 @@ describe('share links', () => {
     expect(await preview(env, 'show', id('https://feeds.example.com/private?auth=abc'))).toMatchObject({ title: 'Mine' })
     expect(asked).toEqual(['https://feeds.example.com/private?auth=abc'])
   })
+  it('serves an episode link whose short id ends like a file name', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => new Response('no', { status: 500 })))
+    expect((await worker.fetch(new Request(site + '/episode/' + id('https://feeds.example.com/rss') + '.' + id('PC2068')), env)).status).toBe(200)
+    expect((await worker.fetch(new Request(site + '/missing.png'), env)).status).toBe(404)
+  })
   it('serves the player for its pages and a 404 for unknown ones', async () => {
     expect((await worker.fetch(new Request(site + '/library/episodes'), env)).status).toBe(200)
     expect((await worker.fetch(new Request(site + '/no/such/page'), env)).status).toBe(404)
