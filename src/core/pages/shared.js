@@ -5,7 +5,7 @@ export const APPLE_SOURCE = 'https://github.com/meltemiapps/akroasi';
 export const SOURCE = '/source/akroasi-web.zip';
 export const WEB_SOURCE = 'https://github.com/meltemiapps/Akroasi-Web';
 export const VERSION = '1.0.0';
-export const UPDATED = '22 December 2026';
+export const UPDATED = '1 January 2027';
 const OFFICE = '5th Floor, 167-169 Great Portland Street, London W1W 5PF';
 export const COMPANY = {
   en: `© 2026 Meltemi Apps Ltd. Registered in England and Wales, company number 17618449. Registered office: ${OFFICE}.`,

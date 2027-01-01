@@ -17,7 +17,7 @@ export default {
       'In English, Greek, Spanish (Spain and Mexico), Italian and French.') + `
     <h2>The web player</h2><p>This site is Akroasi itself, in any modern browser on a phone, tablet or computer. It keeps your library in your browser, works with your keyboard's media keys and your phone's lock screen, opens offline with your library, and can be installed like an app. A few things only the apps can do: iCloud sync, downloads, captions made on your device, widgets, Siri and Apple Watch. CarPlay comes with the iPhone app. <a href="/apps">See every platform</a>.</p>
     <h2>Privacy</h2><p>Akroasi collects no data. Your shows, history and settings stay on your device. Search sends only the words you type. Podcast files come straight from each publisher, with no account, cookies or device identifier. <a href="/privacy">Read the privacy policy</a>.</p>
-    <h2>Value 4 Value</h2><p>A Boost is a voluntary thank-you from you to a podcast's creators. Akroasi opens your own wallet with the creators' details; the payment happens there. Akroasi never handles, holds or takes a share of any money, sells nothing and unlocks nothing.</p>
+    <h2>Value 4 Value</h2><p>A Boost is a voluntary thank-you from you to a podcast's creators. Akroasi opens your own wallet with the creators' details; the payment happens there. Akroasi never handles, holds or takes a share of a Boost, and a Boost unlocks nothing.</p>
     <h2>Open source</h2><p>Akroasi is free software under the GNU General Public License, version 3 or later. ${out(APPLE_SOURCE, 'The app\'s source is on GitHub')}, and <a href="/source">this site's source</a> can be downloaded here.</p>
     <h2>Who makes it</h2><p>Meltemi Apps Ltd, London. ${out('https://meltemiapps.co.uk/akroasi/', 'meltemiapps.co.uk/akroasi')} · ${mail}</p>`],
 
@@ -35,7 +35,7 @@ export default {
     `<h2>What only the apps can do</h2><p>A web page can't do everything an app can. These need the App Store app: iCloud sync, downloads for listening offline, captions made on your device, widgets, Siri and Shortcuts, and Apple Watch. CarPlay comes with the iPhone app. Everything else is here.</p>`],
 
   privacy: ['Privacy Policy', 'Akroasi collects no data. No accounts, advertising, analytics, cookies or tracking, on the web or in the apps.',
-    `<p class="lead">In short: Akroasi collects no data. It has no accounts, advertising, analytics, cookies or tracking. Your library stays in your browser, and Meltemi Apps Ltd keeps nothing about you.</p>
+    `<p class="lead">In short: Akroasi collects no data. It has no accounts, advertising, analytics, cookies or tracking. Your library stays in your browser, and Meltemi Apps Ltd keeps nothing about you. The one exception is if you choose to support us with a payment; see Supporting Akroasi.</p>
     <p>Last updated: ${UPDATED}. This policy covers the web player at akroasi.online. The apps for iPhone, iPad, Mac and Apple TV have ${out('https://meltemiapps.co.uk/akroasi/privacy/', 'their own policy')}, with the same promise.</p>
     <h2>What we collect</h2><p>Nothing. The site contains no analytics, telemetry, crash reporting, advertising or tracking code, no cookies, no third-party scripts or fonts, and no content from other sites except the podcasts you choose. Our server keeps no logs about visitors: its logging is switched off.</p>
     <h2>What stays in your browser</h2><p>Your subscriptions, listening history, playback positions, Up Next, clips, stations, boost history and settings are stored in your browser (IndexedDB and local storage) on this device. A password for optional sync and your own Podcast Index key, if you enter them, are kept there too and sent only where they are needed. Clearing the site's data in your browser removes all of it. Backups you download are files on your device; passwords are left out of them.</p>
@@ -53,6 +53,7 @@ export default {
     <h2>Our server</h2><p>akroasi.online runs on Cloudflare. Its small program only serves the site, reads public feeds that browsers can't, signs directory searches and, for sync servers that need it, passes requests on. It stores nothing and logs nothing; Cloudflare may process connection data such as your IP address to deliver and protect the site, as any host does.</p>
     <p>Publishers and hosts receive your IP address when your browser fetches their files, as with any web request. What they do with it is governed by their own policies.</p>
     <h2>Value 4 Value</h2><p>Boosts and support links open your own wallet app or the publisher's website. The site never holds money, payment details or wallet keys. A list of the boosts you started is kept in your browser only.</p>
+    <h2>Supporting Akroasi</h2><p>If you choose to support Akroasi, the link opens a payment page run by Stripe. Stripe collects your payment details and email address under its own privacy policy. We can see your name, email address, amount and payment status, but never your full card number. We use them only for receipts, refunds and our legal accounting records. The player does not know whether you have paid.</p>
     <h2>Children</h2><p>The site does not knowingly collect information from anyone, including children.</p>
     <h2>Changes</h2><p>Changes to this policy are published here and in the site's source.</p>
     <h2>Contact</h2><p>Akroasi is published by Meltemi Apps Ltd, registered in England and Wales (company number 17618449), 5th Floor, 167-169 Great Portland Street, London W1W 5PF, United Kingdom. ${mail}</p>
@@ -74,11 +75,11 @@ export default {
     ])],
 
   terms: ['Terms of Service', 'The short terms for using Akroasi, the free, open-source podcast player, on the web.',
-    `<p>Last updated: 17 December 2026</p><ol>
+    `<p>Last updated: 1 January 2027</p><ol>
     <li><b>The app.</b> Akroasi, on this site and in the App Store, is a free, open-source podcast player, published under the GNU General Public License, version 3 (GPLv3). You may use, copy and modify it under that licence.</li>
     <li><b>Content.</b> Podcasts are published by third parties. We do not host, control or endorse them, and we are not responsible for their content, availability or accuracy. Each publisher's own terms apply to their content.</li>
     <li><b>Your use.</b> Use the site lawfully. Do not use it to infringe anyone's rights, including copyright in podcast content you clip, and do not use our server for anything but listening with the player.</li>
-    <li><b>Payments.</b> Value 4 Value boosts and funding links hand off to services you choose, such as your wallet app or a publisher's website. Any payment is between you and that service. We never process or hold payments.</li>
+    <li><b>Payments.</b> Value 4 Value boosts and funding links hand off to services you choose, such as your wallet app or a publisher's website. Any payment is between you and that service. We never process or hold those payments. Separately, you can choose to support Akroasi with a voluntary payment to Meltemi Apps Ltd, handled by Stripe. It is not required and unlocks nothing. You can ask for a full refund within 14 days at support@meltemiapps.co.uk.</li>
     <li><b>Sync.</b> Optional sync uses a server you run (or, in the Apple apps, your iCloud account). We do not operate a sync service.</li>
     <li><b>No warranty.</b> The site and the app are provided "as is", without warranty of any kind, as set out in the GPLv3. To the extent the law allows, we are not liable for any loss arising from their use.</li>
     <li><b>Changes.</b> We may update these terms. The current version is always on this page and in the source.</li>
