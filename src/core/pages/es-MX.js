@@ -1,4 +1,4 @@
-import { APP_STORE, APPLE_SOURCE, SOURCE, WEB_SOURCE, UPDATED, GPL, out, mail, list, faq, table, badge, platforms, soon, shots } from './shared.js';
+import { APP_STORE, APPLE_SOURCE, SOURCE, WEB_SOURCE, UPDATED, GPL, out, mail, list, faq, table, badge, platforms, soon, shots, support } from './shared.js';
 
 const L = 'es-MX';
 export default {
@@ -17,7 +17,7 @@ export default {
       'En inglés, griego, español (España y México), italiano y francés.') + `
     <h2>El reproductor web</h2><p>Este sitio es el propio Akroasi, en cualquier navegador moderno de un celular, una tableta o una computadora. Guarda tu biblioteca en tu navegador, funciona con las teclas multimedia de tu teclado y con la pantalla bloqueada de tu celular, se abre sin conexión con tu biblioteca y se puede instalar como una app. Algunas cosas solo las pueden hacer las apps: la sincronización con iCloud, las descargas, los subtítulos creados en tu dispositivo, los widgets, Siri y el Apple Watch. CarPlay viene incluido en la app para iPhone. <a href="/apps">Ver todas las plataformas</a>.</p>
     <h2>Privacidad</h2><p>Akroasi no recopila ningún dato. Tus programas, tu historial y tu configuración se quedan en tu dispositivo. La búsqueda solo envía las palabras que escribes. Los archivos de los podcasts llegan directamente de cada editor, sin cuenta, cookies ni identificador del dispositivo. <a href="/privacy">Lee la política de privacidad</a>.</p>
-    <h2>Value 4 Value</h2><p>Un Boost es un agradecimiento voluntario de tu parte a los creadores de un podcast. Akroasi abre tu propia billetera con los datos de los creadores; el pago se hace ahí. Akroasi nunca maneja, guarda ni se queda con parte de un Boost, y un Boost no desbloquea nada.</p>
+    <h2>Value 4 Value</h2><p>Un Boost es un agradecimiento voluntario de tu parte a los creadores de un podcast. Akroasi abre tu propia billetera con los datos de los creadores; el pago se hace ahí. Akroasi nunca maneja, guarda ni se queda con parte de un Boost, y un Boost no desbloquea nada.</p>${support("Apoya a Akroasi", "Akroasi es gratis, sin anuncios y sin rastreo, y así seguirá. Si te gusta, puedes enviar un agradecimiento voluntario a Meltemi Apps Ltd, que la desarrolla. No es obligatorio y no desbloquea nada. Somos una empresa, no una organización de beneficencia.")}
     <h2>Código abierto</h2><p>Akroasi es software libre bajo la Licencia Pública General de GNU, versión 3 o posterior. ${out(APPLE_SOURCE, 'El código fuente de la app está en GitHub')}, y <a href="/source">el código fuente de este sitio</a> se puede descargar aquí.</p>
     <h2>Quién lo hace</h2><p>Meltemi Apps Ltd, Londres. ${out('https://meltemiapps.co.uk/akroasi/', 'meltemiapps.co.uk/akroasi')} · ${mail}</p>`],
 
@@ -72,7 +72,7 @@ export default {
       ['Un episodio no se reproduce o un programa no se actualiza', 'Akroasi obtiene todo directamente del editor del programa, así que un programa puede no estar disponible cuando su proveedor de alojamiento falla. Revisa tu conexión y vuelve a intentarlo más tarde. Algunos programas antiguos ofrecen su audio solo sin cifrado (http); una página segura no puede reproducirlo, así que el reproductor te ofrece abrir el archivo en una pestaña nueva.'],
       ['¿Akroasi recopila mis datos?', 'No. No hay cuentas, analíticas, cookies, publicidad ni rastreo. Consulta la <a href="/privacy">política de privacidad</a> para ver cada solicitud de red que hace el reproductor.'],
       ['Reportar un error o un problema de seguridad', `Escribe a ${mail}. Para problemas de seguridad, pon “Seguridad” en el asunto en lugar de publicarlo. Akroasi es de código abierto; también puedes leer ${out(APPLE_SOURCE, 'el código en GitHub')}.`],
-    ])],
+    ]) + support("Apoya a Akroasi", "Akroasi es gratis, sin anuncios y sin rastreo, y así seguirá. Si te gusta, puedes enviar un agradecimiento voluntario a Meltemi Apps Ltd, que la desarrolla. No es obligatorio y no desbloquea nada. Somos una empresa, no una organización de beneficencia.")],
 
   terms: ['Términos del servicio', 'Los términos breves para usar Akroasi, el reproductor de podcasts gratuito y de código abierto, en la web.',
     `<p>Última actualización: 1 de enero de 2027</p><ol>

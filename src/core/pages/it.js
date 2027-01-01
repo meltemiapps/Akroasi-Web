@@ -1,4 +1,4 @@
-import { APP_STORE, APPLE_SOURCE, SOURCE, WEB_SOURCE, UPDATED, GPL, out, mail, list, faq, table, badge, platforms, soon, shots } from './shared.js';
+import { APP_STORE, APPLE_SOURCE, SOURCE, WEB_SOURCE, UPDATED, GPL, out, mail, list, faq, table, badge, platforms, soon, shots, support } from './shared.js';
 
 const L = 'it';
 export default {
@@ -17,7 +17,7 @@ export default {
       'In inglese, greco, spagnolo (Spagna e Messico), italiano e francese.') + `
     <h2>Il player web</h2><p>Questo sito è Akroasi stessa, in qualsiasi browser moderno su telefono, tablet o computer. Conserva la tua libreria nel browser, funziona con i tasti multimediali della tastiera e con la schermata di blocco del telefono, si apre offline con la tua libreria e si può installare come un'app. Alcune cose le possono fare solo le app: sincronizzazione iCloud, download, sottotitoli creati sul dispositivo, widget, Siri e Apple Watch. CarPlay è incluso in Akroasi per iPhone. <a href="/apps">Vedi tutte le piattaforme</a>.</p>
     <h2>Privacy</h2><p>Akroasi non raccoglie dati. I tuoi programmi, la cronologia e le impostazioni restano sul tuo dispositivo. La ricerca invia solo le parole che digiti. I file dei podcast arrivano direttamente da ciascun editore, senza account, cookie o identificatori del dispositivo. <a href="/privacy">Leggi l'informativa sulla privacy</a>.</p>
-    <h2>Value 4 Value</h2><p>Un Boost è un ringraziamento volontario da parte tua ai creatori di un podcast. Akroasi apre il tuo wallet con i dati dei creatori; il pagamento avviene lì. Akroasi non gestisce, non custodisce e non trattiene mai alcuna parte di un Boost, e un Boost non sblocca nulla.</p>
+    <h2>Value 4 Value</h2><p>Un Boost è un ringraziamento volontario da parte tua ai creatori di un podcast. Akroasi apre il tuo wallet con i dati dei creatori; il pagamento avviene lì. Akroasi non gestisce, non custodisce e non trattiene mai alcuna parte di un Boost, e un Boost non sblocca nulla.</p>${support("Sostieni Akroasi", "Akroasi è gratuita, senza pubblicità e senza tracciamento, e resterà così. Se ti piace, puoi inviare un ringraziamento volontario a Meltemi Apps Ltd, che la sviluppa. Non è obbligatorio e non sblocca nulla. Siamo un’azienda, non un ente di beneficenza.")}
     <h2>Open source</h2><p>Akroasi è software libero distribuito con la GNU General Public License, versione 3 o successiva. ${out(APPLE_SOURCE, "Il codice sorgente dell'app è su GitHub")}, e <a href="/source">il codice sorgente di questo sito</a> si può scaricare qui.</p>
     <h2>Chi la realizza</h2><p>Meltemi Apps Ltd, Londra. ${out('https://meltemiapps.co.uk/akroasi/', 'meltemiapps.co.uk/akroasi')} · ${mail}</p>`],
 
@@ -72,7 +72,7 @@ export default {
       ['Un episodio non parte o un programma non si aggiorna', "Akroasi recupera tutto direttamente dall'editore del programma, quindi un programma può non essere disponibile quando il suo hosting non funziona. Controlla la connessione e riprova più tardi. Alcuni programmi meno recenti offrono l'audio solo senza crittografia (http); una pagina sicura non può riprodurli, quindi il player propone di aprire il file in una nuova scheda."],
       ['Akroasi raccoglie i miei dati?', "No. Non ci sono account, analisi, cookie, pubblicità o tracciamento. Consulta l'<a href=\"/privacy\">informativa sulla privacy</a> per ogni richiesta di rete effettuata dal player."],
       ['Segnalare un bug o un problema di sicurezza', `Scrivi a ${mail}. Per i problemi di sicurezza indica “Sicurezza” nell'oggetto invece di pubblicarli. Akroasi è open source; puoi anche leggere ${out(APPLE_SOURCE, 'il codice su GitHub')}.`],
-    ])],
+    ]) + support("Sostieni Akroasi", "Akroasi è gratuita, senza pubblicità e senza tracciamento, e resterà così. Se ti piace, puoi inviare un ringraziamento volontario a Meltemi Apps Ltd, che la sviluppa. Non è obbligatorio e non sblocca nulla. Siamo un’azienda, non un ente di beneficenza.")],
 
   terms: ['Termini di servizio', 'I brevi termini per usare Akroasi, il player di podcast gratuito e open source, sul web.',
     `<p>Ultimo aggiornamento: 1 gennaio 2027</p><ol>

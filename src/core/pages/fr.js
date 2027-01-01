@@ -1,4 +1,4 @@
-import { APP_STORE, APPLE_SOURCE, SOURCE, WEB_SOURCE, UPDATED, GPL, out, mail, list, faq, table, badge, platforms, soon, shots } from './shared.js';
+import { APP_STORE, APPLE_SOURCE, SOURCE, WEB_SOURCE, UPDATED, GPL, out, mail, list, faq, table, badge, platforms, soon, shots, support } from './shared.js';
 
 const L = 'fr';
 export default {
@@ -17,7 +17,7 @@ export default {
       'En anglais, grec, espagnol (Espagne et Mexique), italien et français.') + `
     <h2>Le lecteur web</h2><p>Ce site, c’est Akroasi lui-même, dans n’importe quel navigateur récent sur un téléphone, une tablette ou un ordinateur. Il conserve votre bibliothèque dans votre navigateur, fonctionne avec les touches multimédias de votre clavier et l’écran verrouillé de votre téléphone, s’ouvre hors ligne avec votre bibliothèque et peut s’installer comme une app. Quelques fonctions sont réservées aux apps : la synchronisation iCloud, les téléchargements, les sous-titres créés sur votre appareil, les widgets, Siri et l’Apple Watch. CarPlay est inclus dans l’app pour iPhone. <a href="/apps">Voir toutes les plateformes</a>.</p>
     <h2>Confidentialité</h2><p>Akroasi ne collecte aucune donnée. Vos émissions, votre historique et vos réglages restent sur votre appareil. La recherche n’envoie que les mots que vous tapez. Les fichiers des podcasts viennent directement de chaque éditeur, sans compte, cookie ni identifiant d’appareil. <a href="/privacy">Lire la politique de confidentialité</a>.</p>
-    <h2>Value 4 Value</h2><p>Un Boost est un remerciement volontaire de votre part aux créateurs d’un podcast. Akroasi ouvre votre propre portefeuille avec les coordonnées des créateurs ; le paiement se fait là-bas. Akroasi ne manipule, ne détient ni ne prélève jamais de part sur un Boost, et un Boost ne débloque rien.</p>
+    <h2>Value 4 Value</h2><p>Un Boost est un remerciement volontaire de votre part aux créateurs d’un podcast. Akroasi ouvre votre propre portefeuille avec les coordonnées des créateurs ; le paiement se fait là-bas. Akroasi ne manipule, ne détient ni ne prélève jamais de part sur un Boost, et un Boost ne débloque rien.</p>${support("Soutenir Akroasi", "Akroasi est gratuite, sans publicité et sans pistage, et le restera. Si elle vous plaît, vous pouvez envoyer un remerciement volontaire à Meltemi Apps Ltd, qui la développe. Ce n’est pas obligatoire et cela ne débloque rien. Nous sommes une entreprise, pas une association caritative.")}
     <h2>Open source</h2><p>Akroasi est un logiciel libre distribué sous la licence publique générale GNU, version 3 ou ultérieure. ${out(APPLE_SOURCE, 'Le code source de l’app est sur GitHub')}, et <a href="/source">le code source de ce site</a> peut être téléchargé ici.</p>
     <h2>Qui le fait</h2><p>Meltemi Apps Ltd, Londres. ${out('https://meltemiapps.co.uk/akroasi/', 'meltemiapps.co.uk/akroasi')} · ${mail}</p>`],
 
@@ -72,7 +72,7 @@ export default {
       ['Un épisode ne se lance pas ou une émission ne se met pas à jour', 'Akroasi récupère tout directement auprès de l’éditeur de l’émission, une émission peut donc être indisponible quand son hébergeur est en panne. Vérifiez votre connexion et réessayez plus tard. Quelques émissions anciennes ne proposent leur audio que sans chiffrement (http) ; une page sécurisée ne peut pas le lire, le lecteur propose donc d’ouvrir le fichier dans un nouvel onglet.'],
       ['Akroasi collecte-t-il mes données ?', 'Non. Il n’y a ni compte, ni mesure d’audience, ni cookies, ni publicité, ni pistage. Consultez la <a href="/privacy">politique de confidentialité</a> pour connaître chaque requête réseau effectuée par le lecteur.'],
       ['Signaler un bug ou un problème de sécurité', `Écrivez à ${mail}. Pour les problèmes de sécurité, indiquez « Sécurité » dans l’objet plutôt que de les publier. Akroasi est open source ; vous pouvez aussi consulter ${out(APPLE_SOURCE, 'le code sur GitHub')}.`],
-    ])],
+    ]) + support("Soutenir Akroasi", "Akroasi est gratuite, sans publicité et sans pistage, et le restera. Si elle vous plaît, vous pouvez envoyer un remerciement volontaire à Meltemi Apps Ltd, qui la développe. Ce n’est pas obligatoire et cela ne débloque rien. Nous sommes une entreprise, pas une association caritative.")],
 
   terms: ['Conditions d’utilisation', 'Les conditions, brèves, d’utilisation d’Akroasi, le lecteur de podcasts gratuit et open source, sur le web.',
     `<p>Dernière mise à jour : 1er janvier 2027</p><ol>

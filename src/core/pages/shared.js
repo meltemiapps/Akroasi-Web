@@ -6,6 +6,8 @@ export const SOURCE = '/source/akroasi-web.zip';
 export const WEB_SOURCE = 'https://github.com/meltemiapps/Akroasi-Web';
 export const VERSION = '1.0.0';
 export const UPDATED = '1 January 2027';
+/** The voluntary support payment page, run by Stripe. Linked from About and Support only, never from the player. */
+export const SUPPORT_URL = 'https://buy.stripe.com/dRm00i1FN62ebbW4f37kc00';
 const OFFICE = '5th Floor, 167-169 Great Portland Street, London W1W 5PF';
 export const COMPANY = {
   en: `© 2026 Meltemi Apps Ltd. Registered in England and Wales, company number 17618449. Registered office: ${OFFICE}.`,
@@ -19,6 +21,7 @@ export const COMPANY = {
 export const BADGE_LOCALE = { en: 'en-us', el: 'el-gr', 'es-MX': 'es-mx', es: 'es-es', it: 'it-it', fr: 'fr-fr' };
 
 export const out = (href, text) => `<a href="${href}" target="_blank" rel="noopener noreferrer">${text}</a>`;
+export const support = (title, text) => `<h2 id="support-akroasi">${title}</h2><p>${text}</p><p><a class="prime" href="${SUPPORT_URL}" target="_blank" rel="noopener noreferrer">${title}</a></p>`;
 export const mail = `<a href="mailto:${EMAIL}">${EMAIL}</a>`;
 export const list = (...items) => `<ul>${items.map((i) => `<li>${i}</li>`).join('')}</ul>`;
 export const faq = (items) => items.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');

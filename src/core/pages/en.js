@@ -1,4 +1,4 @@
-import { APP_STORE, APPLE_SOURCE, SOURCE, WEB_SOURCE, UPDATED, GPL, out, mail, list, faq, table, badge, platforms, soon, shots } from './shared.js';
+import { APP_STORE, APPLE_SOURCE, SOURCE, WEB_SOURCE, UPDATED, GPL, out, mail, list, faq, table, badge, platforms, soon, shots, support } from './shared.js';
 
 const L = 'en';
 export default {
@@ -17,7 +17,7 @@ export default {
       'In English, Greek, Spanish (Spain and Mexico), Italian and French.') + `
     <h2>The web player</h2><p>This site is Akroasi itself, in any modern browser on a phone, tablet or computer. It keeps your library in your browser, works with your keyboard's media keys and your phone's lock screen, opens offline with your library, and can be installed like an app. A few things only the apps can do: iCloud sync, downloads, captions made on your device, widgets, Siri and Apple Watch. CarPlay comes with the iPhone app. <a href="/apps">See every platform</a>.</p>
     <h2>Privacy</h2><p>Akroasi collects no data. Your shows, history and settings stay on your device. Search sends only the words you type. Podcast files come straight from each publisher, with no account, cookies or device identifier. <a href="/privacy">Read the privacy policy</a>.</p>
-    <h2>Value 4 Value</h2><p>A Boost is a voluntary thank-you from you to a podcast's creators. Akroasi opens your own wallet with the creators' details; the payment happens there. Akroasi never handles, holds or takes a share of a Boost, and a Boost unlocks nothing.</p>
+    <h2>Value 4 Value</h2><p>A Boost is a voluntary thank-you from you to a podcast's creators. Akroasi opens your own wallet with the creators' details; the payment happens there. Akroasi never handles, holds or takes a share of a Boost, and a Boost unlocks nothing.</p>${support("Support Akroasi", "Akroasi is free, with no ads and no tracking, and it stays that way. If you enjoy it, you can send a voluntary thank-you to Meltemi Apps Ltd, who make it. You don't have to, and it unlocks nothing. We are a company, not a charity.")}
     <h2>Open source</h2><p>Akroasi is free software under the GNU General Public License, version 3 or later. ${out(APPLE_SOURCE, 'The app\'s source is on GitHub')}, and <a href="/source">this site's source</a> can be downloaded here.</p>
     <h2>Who makes it</h2><p>Meltemi Apps Ltd, London. ${out('https://meltemiapps.co.uk/akroasi/', 'meltemiapps.co.uk/akroasi')} · ${mail}</p>`],
 
@@ -72,7 +72,7 @@ export default {
       ['An episode won\'t play or a show won\'t update', 'Akroasi fetches everything straight from the show\'s publisher, so a show can be unavailable when its host is down. Check your connection and try again later. A few older shows offer their audio only without encryption (http); a secure page can\'t play those, so the player offers to open the file in a new tab.'],
       ['Does Akroasi collect my data?', 'No. There are no accounts, analytics, cookies, advertising or tracking. See the <a href="/privacy">privacy policy</a> for every network request the player makes.'],
       ['Reporting a bug or a security issue', `Email ${mail}. For security issues please put “Security” in the subject rather than posting publicly. Akroasi is open source; you can also read ${out(APPLE_SOURCE, 'the code on GitHub')}.`],
-    ])],
+    ]) + support("Support Akroasi", "Akroasi is free, with no ads and no tracking, and it stays that way. If you enjoy it, you can send a voluntary thank-you to Meltemi Apps Ltd, who make it. You don't have to, and it unlocks nothing. We are a company, not a charity.")],
 
   terms: ['Terms of Service', 'The short terms for using Akroasi, the free, open-source podcast player, on the web.',
     `<p>Last updated: 1 January 2027</p><ol>
